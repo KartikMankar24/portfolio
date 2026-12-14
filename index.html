@@ -3,30 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kartik Mankar — Product Manager | MBA (Data Science & AI), IIT Mandi</title>
-  
+  <title>Kartik Mankar — Associate &amp; Technical Product Manager | IIT Mandi</title>
+
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Product Management portfolio of Kartik Mankar — MBA in Data Science & AI at IIT Mandi with shipped industrial AI experience at Haber Technologies. Explore case studies across B2B SaaS, FinTech, and AI products." />
-  <meta name="keywords" content="Kartik Mankar, Product Manager, PM Portfolio, IIT Mandi, Haber Technologies, Associate Product Manager, APM, AI Product Manager, B2B SaaS, FinTech, Technical PM" />
+  <meta name="description" content="Product Management portfolio of Kartik Mankar — Associate Product Manager (3 yrs at Haber), MBA in Data Science &amp; AI at IIT Mandi. Shipped industrial B2B SaaS, full-stack AI systems, FinTech, and analytics builds." />
+  <meta name="keywords" content="Kartik Mankar, Associate Product Manager, Technical Product Manager, Product Owner, IIT Mandi, Haber, Agile Capital Services, B2B SaaS, FinTech, AI Product Manager" />
   <meta name="author" content="Kartik Mankar" />
-  
+
   <!-- Open Graph / LinkedIn / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://kartikmankar.com/" />
-  <meta property="og:title" content="Kartik Mankar — Product Manager Portfolio" />
-  <meta property="og:description" content="MBA in Data Science & AI (IIT Mandi) with shipped industrial AI product ownership at Haber Technologies. 5 in-depth case studies across B2B SaaS, FinTech, and AI products." />
+  <meta property="og:url" content="https://kartik-mankar-portfolio.vercel.app/" />
+  <meta property="og:title" content="Kartik Mankar — Associate &amp; Technical Product Manager Portfolio" />
+  <meta property="og:description" content="Associate Product Manager (Haber · Kaiznn &amp; Mt. Fuji) and MBA in Data Science &amp; AI (IIT Mandi). Explore shipped industrial AI products, full-stack AI builds, and FinTech case studies." />
   <meta property="og:image" content="kartik-headshot.jpg" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Kartik Mankar — Product Manager Portfolio" />
-  <meta name="twitter:description" content="MBA in Data Science & AI (IIT Mandi) with shipped industrial AI product ownership at Haber Technologies. View case studies across B2B SaaS, FinTech, and AI products." />
+  <meta name="twitter:title" content="Kartik Mankar — Associate &amp; Technical Product Manager Portfolio" />
+  <meta name="twitter:description" content="Associate Product Manager (Haber · Kaiznn &amp; Mt. Fuji) and MBA in Data Science &amp; AI (IIT Mandi). Shipped B2B SaaS, full-stack AI systems, and FinTech case studies." />
   <meta name="twitter:image" content="kartik-headshot.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  
+
   <style>
     /* ═══════════════════════════════════════════
        ROOT & RESET
@@ -40,13 +40,12 @@
       --cyan:    #22d3ee;
       --white:   #ffffff;
       --off:     #f8fafc;
-      /* Accessibility: WCAG AAA high-contrast slate text on dark background */
       --muted:   #94a3b8;
       --muted-light: #cbd5e1;
       --border:  rgba(255,255,255,0.12);
       --border-light: rgba(255,255,255,0.18);
-      --glass:   rgba(255,255,255,0.04);
-      --glass2:  rgba(255,255,255,0.07);
+      --glass:   rgba(255,255,255,0.035);
+      --glass2:  rgba(255,255,255,0.065);
       --glow:    rgba(14,165,233,0.3);
       --font:    'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       --grotesk: 'Space Grotesk', sans-serif;
@@ -60,20 +59,22 @@
       line-height: 1.6;
       overflow-x: hidden;
       cursor: auto;
+      -webkit-font-smoothing: antialiased;
     }
     a { text-decoration: none; color: inherit; }
+    button { font-family: inherit; }
     ul { list-style: none; }
     img { display: block; max-width: 100%; }
     ::selection { background: rgba(14,165,233,0.4); color: #fff; }
 
     /* ═══════════════════════════════════════════
-       LOADER (Fast, non-blocking: 300ms)
+       LOADER (Fast, non-blocking: 250ms)
     ═══════════════════════════════════════════ */
     #loader {
       position: fixed; inset: 0; z-index: 9999;
       background: var(--bg);
       display: flex; align-items: center; justify-content: center;
-      flex-direction: column; gap: 24px;
+      flex-direction: column; gap: 20px;
       transition: opacity 0.3s ease, visibility 0.3s ease;
     }
     #loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
@@ -92,16 +93,16 @@
       height: 100%; width: 0;
       background: linear-gradient(90deg, var(--teal), var(--cyan));
       border-radius: 2px;
-      animation: loaderFill 0.4s var(--ease) forwards;
+      animation: loaderFill 0.35s var(--ease) forwards;
     }
     @keyframes loaderFill { to { width: 100%; } }
     .loader-text {
-      font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase;
+      font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
       color: var(--muted-light); font-weight: 600;
     }
 
     /* ═══════════════════════════════════════════
-       CUSTOM CURSOR (Only fine pointer / desktop)
+       CUSTOM CURSOR (Desktop / fine pointer only)
     ═══════════════════════════════════════════ */
     .cursor-dot, .cursor-ring { display: none; }
     @media (hover: hover) and (pointer: fine) {
@@ -126,7 +127,7 @@
     }
 
     /* ═══════════════════════════════════════════
-       SCROLL PROGRESS
+       SCROLL PROGRESS & REVEAL
     ═══════════════════════════════════════════ */
     .scroll-progress {
       position: fixed; top: 0; left: 0; z-index: 9000;
@@ -134,13 +135,23 @@
       background: linear-gradient(90deg, var(--teal), var(--cyan));
       transition: width 0.1s linear;
     }
+    .reveal-item {
+      opacity: 1; transform: translateY(0);
+      transition: opacity 0.55s var(--ease), transform 0.55s var(--ease);
+    }
+    .js-reveal .reveal-item { opacity: 0; transform: translateY(20px); }
+    .js-reveal .reveal-item.in-view { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) {
+      .js-reveal .reveal-item { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
 
     /* ═══════════════════════════════════════════
        NAVIGATION
     ═══════════════════════════════════════════ */
     #nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-      padding: 18px 48px;
+      padding: 16px 48px;
       display: flex; align-items: center; justify-content: space-between;
       transition: background 0.3s ease, padding 0.3s ease, border-bottom 0.3s ease;
     }
@@ -150,9 +161,7 @@
       padding: 12px 48px;
       border-bottom: 1px solid var(--border);
     }
-    .nav-left {
-      display: flex; align-items: center; gap: 14px;
-    }
+    .nav-left { display: flex; align-items: center; gap: 14px; }
     .nav-avatar {
       width: 38px; height: 38px; border-radius: 50%;
       object-fit: cover; object-position: center top;
@@ -160,25 +169,23 @@
       box-shadow: 0 0 12px rgba(14,165,233,0.35);
       flex-shrink: 0;
     }
-    .nav-brand {
-      display: flex; flex-direction: column;
-    }
+    .nav-brand { display: flex; flex-direction: column; }
     .nav-logo-text {
       font-family: var(--grotesk); font-weight: 700; font-size: 1.05rem;
       letter-spacing: -0.02em; color: var(--white); line-height: 1.2;
     }
     .nav-role-text {
-      font-size: 0.7rem; font-weight: 500; color: var(--teal);
-      letter-spacing: 0.04em; text-transform: uppercase;
+      font-size: 0.68rem; font-weight: 600; color: var(--teal);
+      letter-spacing: 0.06em; text-transform: uppercase;
     }
-    .nav-links { display: flex; align-items: center; gap: 32px; }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
     .nav-links a {
-      font-size: 0.82rem; font-weight: 600; letter-spacing: 0.04em;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em;
       color: var(--muted-light); text-transform: uppercase;
       transition: color 0.2s ease; position: relative;
     }
     .nav-links a::after {
-      content: ''; position: absolute; bottom: -3px; left: 0; right: 0;
+      content: ''; position: absolute; bottom: -4px; left: 0; right: 0;
       height: 1.5px; background: var(--teal);
       transform: scaleX(0); transform-origin: left;
       transition: transform 0.25s ease;
@@ -186,14 +193,12 @@
     .nav-links a:hover { color: var(--white); }
     .nav-links a:hover::after { transform: scaleX(1); }
 
-    .nav-actions {
-      display: flex; align-items: center; gap: 12px;
-    }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
     .nav-resume-btn {
       display: inline-flex; align-items: center; gap: 7px;
-      padding: 9px 18px; border-radius: 8px;
+      padding: 9px 16px; border-radius: 8px;
       background: linear-gradient(135deg, var(--teal), var(--cyan));
-      color: #030d1a; font-size: 0.78rem; font-weight: 700;
+      color: #030d1a; font-size: 0.76rem; font-weight: 700;
       letter-spacing: 0.04em; text-transform: uppercase;
       transition: all 0.25s ease; box-shadow: 0 0 16px rgba(14,165,233,0.3);
     }
@@ -203,9 +208,9 @@
     }
     .nav-resume-btn svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; }
     .nav-contact-btn {
-      padding: 9px 18px; border-radius: 8px;
+      padding: 9px 16px; border-radius: 8px;
       background: transparent; border: 1px solid var(--border-light);
-      font-size: 0.78rem; font-weight: 600; color: var(--muted-light);
+      font-size: 0.76rem; font-weight: 600; color: var(--muted-light);
       letter-spacing: 0.04em; text-transform: uppercase;
       transition: all 0.25s ease;
     }
@@ -231,26 +236,24 @@
 
     /* Mobile Menu Drawer */
     .mobile-menu {
-      position: fixed; top: 70px; left: 0; right: 0;
+      position: fixed; top: 68px; left: 0; right: 0;
       background: rgba(3,13,26,0.98); backdrop-filter: blur(24px);
-      border-bottom: 1px solid var(--border); padding: 24px 28px 32px;
-      display: flex; flex-direction: column; gap: 20px;
+      border-bottom: 1px solid var(--border); padding: 20px 24px 28px;
+      display: flex; flex-direction: column; gap: 14px;
       transform: translateY(-120%); opacity: 0; pointer-events: none;
       transition: transform 0.3s var(--ease), opacity 0.3s ease;
       z-index: 999;
     }
-    .mobile-menu.open {
-      transform: translateY(0); opacity: 1; pointer-events: auto;
-    }
+    .mobile-menu.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
     .mobile-menu a {
-      font-size: 1rem; font-weight: 600; color: var(--white);
+      font-size: 0.98rem; font-weight: 600; color: var(--white);
       padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.06);
     }
     .mobile-menu .mobile-resume {
       display: flex; align-items: center; justify-content: center; gap: 8px;
       background: linear-gradient(135deg, var(--teal), var(--cyan));
       color: #030d1a; font-weight: 700; padding: 14px; border-radius: 10px;
-      margin-top: 10px; text-transform: uppercase; font-size: 0.88rem;
+      margin-top: 8px; text-transform: uppercase; font-size: 0.86rem; border-bottom: none;
     }
 
     /* ═══════════════════════════════════════════
@@ -259,7 +262,7 @@
     #hero {
       position: relative; width: 100%; min-height: 100vh;
       display: flex; align-items: center; overflow: hidden;
-      padding: 120px 0 60px;
+      padding: 112px 0 64px;
     }
     #heroCanvas {
       position: absolute; inset: 0; width: 100%; height: 100%;
@@ -267,7 +270,7 @@
     }
     .hero-overlay {
       position: absolute; inset: 0;
-      background: radial-gradient(ellipse 70% 80% at 50% 50%, transparent 0%, rgba(3,13,26,0.65) 100%);
+      background: radial-gradient(ellipse 70% 80% at 50% 50%, transparent 0%, rgba(3,13,26,0.68) 100%);
       pointer-events: none;
     }
     .hero-layout {
@@ -277,23 +280,23 @@
       gap: 48px; align-items: center;
     }
     .hero-content { max-width: 720px; }
-    
+
     .hero-eyebrow {
       display: inline-flex; align-items: center; gap: 10px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     .hero-eyebrow-line {
       display: inline-block; width: 32px; height: 1.5px; background: var(--teal);
     }
     .hero-eyebrow span {
-      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em;
+      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.11em;
       text-transform: uppercase; color: var(--teal);
     }
     .hero-name {
       font-family: var(--grotesk); font-weight: 700;
-      font-size: clamp(3rem, 6.5vw, 5.5rem);
-      line-height: 1.0; letter-spacing: -0.03em;
-      margin-bottom: 24px;
+      font-size: clamp(3rem, 6.2vw, 5.2rem);
+      line-height: 0.98; letter-spacing: -0.03em;
+      margin-bottom: 22px;
     }
     .hero-name .line1 { color: var(--white); display: block; }
     .hero-name .line2 {
@@ -302,33 +305,34 @@
       background-clip: text; display: block;
     }
     .hero-sub {
-      font-size: clamp(1rem, 1.4vw, 1.15rem); color: var(--muted-light);
-      margin-bottom: 36px; line-height: 1.7; max-width: 580px;
+      font-size: clamp(1rem, 1.35vw, 1.12rem); color: var(--muted-light);
+      margin-bottom: 32px; line-height: 1.72; max-width: 600px;
     }
     .hero-sub strong { color: var(--white); font-weight: 600; }
-    
+
     .hero-ctas {
-      display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px;
+      display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 32px;
     }
     .btn-resume {
       display: inline-flex; align-items: center; gap: 9px;
-      padding: 14px 28px; border-radius: 10px;
+      padding: 13px 26px; border-radius: 10px;
       background: linear-gradient(135deg, var(--teal), var(--cyan));
-      color: #030d1a; font-size: 0.88rem; font-weight: 800;
+      color: #030d1a; font-size: 0.85rem; font-weight: 800;
       letter-spacing: 0.04em; text-transform: uppercase;
-      transition: all 0.25s ease; box-shadow: 0 0 24px rgba(14,165,233,0.4);
+      transition: all 0.25s ease; box-shadow: 0 0 24px rgba(14,165,233,0.38);
+      border: none;
     }
     .btn-resume:hover {
-      box-shadow: 0 0 36px rgba(14,165,233,0.65);
+      box-shadow: 0 0 36px rgba(14,165,233,0.62);
       transform: translateY(-2px); color: #000;
     }
     .btn-resume svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; }
-    
+
     .btn-primary {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 14px 28px; border-radius: 10px;
+      padding: 13px 24px; border-radius: 10px;
       background: var(--glass2); border: 1.5px solid var(--border-light);
-      color: var(--white); font-size: 0.88rem; font-weight: 700;
+      color: var(--white); font-size: 0.85rem; font-weight: 700;
       letter-spacing: 0.04em; text-transform: uppercase;
       transition: all 0.25s ease;
     }
@@ -338,26 +342,39 @@
     }
     .btn-secondary {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 14px 24px; border-radius: 10px;
+      padding: 13px 22px; border-radius: 10px;
       background: transparent; border: 1px solid var(--border);
-      color: var(--muted-light); font-size: 0.85rem; font-weight: 600;
+      color: var(--muted-light); font-size: 0.84rem; font-weight: 600;
       letter-spacing: 0.03em; transition: all 0.25s ease;
     }
     .btn-secondary:hover {
       border-color: var(--teal); color: var(--white); transform: translateY(-2px);
+      background: rgba(14,165,233,0.06);
     }
 
-    /* Hero Headshot Card (Replaces initials branding) */
+    .hero-proof-strip {
+      display: flex; flex-wrap: wrap; gap: 18px;
+      padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.09);
+    }
+    .hero-proof-item {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 0.8rem; color: var(--muted);
+    }
+    .hero-proof-item strong {
+      font-family: var(--grotesk); font-size: 0.96rem; font-weight: 700; color: var(--white);
+    }
+
+    /* Hero Headshot Card */
     .hero-profile-card {
-      background: var(--glass);
+      background: linear-gradient(180deg, rgba(255,255,255,0.055), rgba(255,255,255,0.025));
       border: 1px solid var(--border-light);
       border-radius: 24px; padding: 28px;
-      position: relative; backdrop-filter: blur(16px);
-      box-shadow: 0 20px 50px rgba(0,0,0,0.5), 0 0 40px rgba(14,165,233,0.1);
+      position: relative; backdrop-filter: blur(18px);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.55), 0 0 40px rgba(14,165,233,0.1);
       display: flex; flex-direction: column; align-items: center; text-align: center;
     }
     .hero-photo-wrap {
-      position: relative; width: 180px; height: 180px; margin-bottom: 20px;
+      position: relative; width: 168px; height: 168px; margin-bottom: 18px;
     }
     .hero-photo-img {
       width: 100%; height: 100%; border-radius: 50%;
@@ -366,14 +383,14 @@
       box-shadow: 0 0 30px rgba(14,165,233,0.4);
     }
     .hero-status-pill {
-      position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
+      position: absolute; bottom: -2px; left: 50%; transform: translateX(-50%);
       display: inline-flex; align-items: center; gap: 7px;
-      background: rgba(3,13,26,0.92); border: 1px solid rgba(16,185,129,0.4);
-      padding: 5px 12px; border-radius: 100px; font-size: 0.7rem; font-weight: 700;
+      background: rgba(3,13,26,0.94); border: 1px solid rgba(16,185,129,0.45);
+      padding: 5px 12px; border-radius: 100px; font-size: 0.68rem; font-weight: 700;
       color: #34d399; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,0.4);
     }
     .pulse-dot {
-      width: 8px; height: 8px; border-radius: 50%; background: #10b981;
+      width: 7px; height: 7px; border-radius: 50%; background: #10b981;
       box-shadow: 0 0 8px #10b981; animation: pulse 2s infinite;
     }
     @keyframes pulse {
@@ -385,25 +402,38 @@
       color: var(--white); margin-bottom: 4px;
     }
     .hero-profile-degree {
-      font-size: 0.82rem; font-weight: 500; color: var(--teal); margin-bottom: 14px;
+      font-size: 0.8rem; font-weight: 600; color: var(--teal); margin-bottom: 14px;
     }
     .hero-profile-highlights {
-      display: flex; flex-direction: column; gap: 8px; width: 100%;
-      padding-top: 14px; border-top: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 9px; width: 100%;
+      padding: 14px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
     }
     .hero-profile-tag {
-      font-size: 0.78rem; color: var(--muted-light);
-      display: flex; align-items: center; gap: 8px; text-align: left;
+      font-size: 0.77rem; color: var(--muted-light);
+      display: flex; align-items: baseline; gap: 8px; text-align: left; line-height: 1.45;
     }
-    .hero-profile-tag span { color: var(--white); font-weight: 600; }
+    .hero-profile-tag span { color: var(--white); font-weight: 600; min-width: 64px; flex-shrink: 0; }
+    .hero-profile-links {
+      display: flex; gap: 10px; width: 100%; margin-top: 14px;
+    }
+    .hero-social-btn {
+      flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 9px 12px; border-radius: 10px;
+      background: var(--glass2); border: 1px solid var(--border);
+      font-size: 0.75rem; font-weight: 600; color: var(--muted-light);
+      transition: all 0.2s ease;
+    }
+    .hero-social-btn:hover {
+      border-color: var(--teal); color: var(--white); background: rgba(14,165,233,0.1);
+    }
 
     /* ═══════════════════════════════════════════
        SECTION BASE
     ═══════════════════════════════════════════ */
-    section { padding: 110px 0; position: relative; }
+    section { padding: 104px 0; position: relative; }
     .container { max-width: 1200px; margin: 0 auto; padding: 0 48px; }
     .section-tag {
-      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em;
+      font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em;
       text-transform: uppercase; color: var(--teal);
       display: flex; align-items: center; gap: 12px; margin-bottom: 14px;
     }
@@ -411,26 +441,26 @@
       content: ''; display: inline-block; width: 28px; height: 1.5px; background: var(--teal);
     }
     .section-title {
-      font-family: var(--grotesk); font-size: clamp(2.2rem, 4vw, 3.2rem);
+      font-family: var(--grotesk); font-size: clamp(2.1rem, 4vw, 3.1rem);
       font-weight: 700; letter-spacing: -0.03em; line-height: 1.12;
       margin-bottom: 16px;
     }
     .section-desc {
-      color: var(--muted-light); font-size: 1.02rem; max-width: 600px; line-height: 1.7;
+      color: var(--muted-light); font-size: 1rem; max-width: 620px; line-height: 1.7;
     }
-    .section-header { margin-bottom: 60px; }
+    .section-header { margin-bottom: 52px; }
 
     /* ═══════════════════════════════════════════
-       ABOUT SECTION
+       ABOUT & EXPERIENCE SECTION
     ═══════════════════════════════════════════ */
     #about { background: var(--bg2); }
     .about-grid {
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: 48px; align-items: start;
+      display: grid; grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px; align-items: start;
     }
     .about-statement {
-      font-size: 1.1rem; color: var(--muted-light);
-      line-height: 1.8; margin-bottom: 32px;
+      font-size: 1.04rem; color: var(--muted-light);
+      line-height: 1.78; margin-bottom: 28px;
     }
     .about-statement strong { color: var(--white); font-weight: 600; }
     .about-cards {
@@ -439,28 +469,29 @@
     .about-card {
       background: var(--glass2);
       border: 1px solid var(--border);
-      border-radius: 14px; padding: 22px;
+      border-radius: 14px; padding: 20px;
       transition: border-color 0.25s ease, background 0.25s ease;
     }
     .about-card:hover {
       border-color: rgba(14,165,233,0.4);
       background: rgba(14,165,233,0.06);
     }
-    .about-card-icon { font-size: 1.5rem; margin-bottom: 10px; }
     .about-card-title {
-      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
       text-transform: uppercase; color: var(--teal); margin-bottom: 6px;
     }
     .about-card-value {
-      font-size: 0.92rem; color: var(--white); font-weight: 500; line-height: 1.5;
+      font-size: 0.9rem; color: var(--white); font-weight: 600; line-height: 1.5;
+    }
+    .about-card-sub {
+      display: block; color: var(--muted); font-size: 0.76rem; font-weight: 400; margin-top: 3px;
     }
 
-    .about-right { }
-    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .stat-card {
       background: var(--glass);
       border: 1px solid var(--border); border-radius: 16px;
-      padding: 26px 20px; text-align: center;
+      padding: 24px 18px; text-align: center;
       transition: all 0.25s ease;
     }
     .stat-card:hover {
@@ -469,48 +500,109 @@
       transform: translateY(-3px);
     }
     .stat-num {
-      font-family: var(--grotesk); font-size: 2.5rem; font-weight: 700;
+      font-family: var(--grotesk); font-size: 2.35rem; font-weight: 700;
       line-height: 1; margin-bottom: 8px;
       background: linear-gradient(135deg, var(--teal), var(--cyan));
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       background-clip: text;
     }
     .stat-label {
-      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em;
+      font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em;
       text-transform: uppercase; color: var(--muted-light); line-height: 1.4;
     }
     .pm-approach {
-      margin-top: 24px;
+      margin-top: 18px;
       background: var(--glass);
       border: 1px solid var(--border); border-radius: 16px;
-      padding: 24px;
+      padding: 22px;
     }
     .pm-approach-label {
       font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
-      text-transform: uppercase; color: var(--teal); margin-bottom: 14px;
+      text-transform: uppercase; color: var(--teal); margin-bottom: 12px;
     }
     .pm-steps-row { display: flex; flex-wrap: wrap; gap: 6px; }
     .pm-step-pill {
       padding: 5px 11px; border-radius: 100px;
-      background: rgba(14,165,233,0.12); border: 1px solid rgba(14,165,233,0.25);
-      font-size: 0.74rem; font-weight: 600; color: rgba(14,165,233,0.95);
+      background: rgba(14,165,233,0.1); border: 1px solid rgba(14,165,233,0.25);
+      font-size: 0.73rem; font-weight: 600; color: rgba(34,211,238,0.95);
+    }
+
+    /* Career Timeline */
+    .timeline-block {
+      margin-top: 56px;
+      padding-top: 44px;
+      border-top: 1px solid var(--border);
+    }
+    .timeline-header {
+      display: flex; align-items: baseline; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; margin-bottom: 28px;
+    }
+    .timeline-heading {
+      font-family: var(--grotesk); font-size: 1.45rem; font-weight: 700; color: var(--white);
+    }
+    .timeline-sub { font-size: 0.85rem; color: var(--muted); }
+    .timeline-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;
+    }
+    .exp-card {
+      background: var(--glass);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px;
+      display: flex; flex-direction: column; gap: 10px;
+      transition: border-color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+    }
+    .exp-card:hover {
+      border-color: rgba(14,165,233,0.4);
+      background: rgba(14,165,233,0.045);
+      transform: translateY(-2px);
+    }
+    .exp-card.featured-exp {
+      border-color: rgba(14,165,233,0.32);
+      background: linear-gradient(180deg, rgba(14,165,233,0.07), rgba(255,255,255,0.02));
+    }
+    .exp-top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; flex-wrap: wrap;
+    }
+    .exp-period {
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--teal);
+      background: rgba(14,165,233,0.12); padding: 4px 10px; border-radius: 100px;
+    }
+    .exp-loc { font-size: 0.74rem; color: var(--muted); }
+    .exp-role {
+      font-family: var(--grotesk); font-size: 1.08rem; font-weight: 700; color: var(--white);
+      line-height: 1.3;
+    }
+    .exp-company { font-size: 0.85rem; font-weight: 600; color: var(--cyan); }
+    .exp-bullets {
+      display: flex; flex-direction: column; gap: 7px; margin-top: 4px;
+    }
+    .exp-bullets li {
+      font-size: 0.83rem; color: var(--muted-light); line-height: 1.55;
+      padding-left: 14px; position: relative;
+    }
+    .exp-bullets li::before {
+      content: '▹'; position: absolute; left: 0; color: var(--teal); font-weight: 700;
     }
 
     /* ═══════════════════════════════════════════
-       WORK / CASE STUDIES
+       WORK / CASE STUDIES & BUILDS
     ═══════════════════════════════════════════ */
     #work { background: var(--bg); }
-    .work-grid { display: grid; gap: 28px; }
+    .work-grid { display: grid; gap: 26px; }
     .cs-card {
       background: var(--glass);
       border: 1px solid var(--border);
-      border-radius: 22px; padding: 36px;
-      transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+      border-radius: 22px; padding: 34px;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease;
       position: relative; overflow: hidden;
+      display: flex; flex-direction: column;
     }
     .cs-card:hover {
-      box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(14,165,233,0.25);
-      border-color: rgba(14,165,233,0.35);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 0 1px rgba(14,165,233,0.28);
+      border-color: rgba(14,165,233,0.38);
+      transform: translateY(-2px);
     }
     .cs-accent-bar {
       position: absolute; top: 0; left: 0; right: 0;
@@ -524,172 +616,183 @@
       pointer-events: none; z-index: 0;
     }
     .cs-card:hover .cs-card-glow { opacity: 0.16; }
-    .cs-card-inner { position: relative; z-index: 2; }
-    .cs-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .cs-card-inner {
+      position: relative; z-index: 2;
+      display: flex; flex-direction: column; height: 100%;
+    }
+    .cs-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
 
-    /* Case study card headers & status tags */
     .cs-meta {
       display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 18px; flex-wrap: wrap; gap: 10px;
+      margin-bottom: 16px; flex-wrap: wrap; gap: 10px;
     }
     .cs-number {
-      font-family: var(--grotesk); font-size: 0.75rem; font-weight: 700;
+      font-family: var(--grotesk); font-size: 0.74rem; font-weight: 700;
       letter-spacing: 0.1em; color: var(--muted-light); text-transform: uppercase;
     }
     .cs-status-tag {
-      padding: 5px 13px; border-radius: 100px;
-      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em;
+      padding: 5px 12px; border-radius: 100px;
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em;
       text-transform: uppercase; display: inline-flex; align-items: center; gap: 6px;
     }
     .status-shipped {
       background: rgba(16,185,129,0.16); color: #34d399;
       border: 1px solid rgba(16,185,129,0.4);
     }
+    .status-shipped::before {
+      content: ''; width: 6px; height: 6px; border-radius: 50%; background: #10b981;
+    }
+    .status-build {
+      background: rgba(14,165,233,0.16); color: #38bdf8;
+      border: 1px solid rgba(14,165,233,0.4);
+    }
     .status-concept {
       background: rgba(167,139,250,0.16); color: #c4b5fd;
       border: 1px solid rgba(167,139,250,0.4);
+    }
+    .status-analytics {
+      background: rgba(245,158,11,0.16); color: #fbbf24;
+      border: 1px solid rgba(245,158,11,0.4);
     }
     .status-teardown {
       background: rgba(248,113,113,0.16); color: #fca5a5;
       border: 1px solid rgba(248,113,113,0.4);
     }
-    .status-shipped::before {
-      content: ''; width: 6px; height: 6px; border-radius: 50%; background: #10b981;
-    }
 
     .cs-domains {
-      display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 20px;
+      display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px;
     }
     .cs-domain {
-      padding: 4px 11px; border-radius: 100px;
-      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em;
+      padding: 4px 10px; border-radius: 100px;
+      font-size: 0.71rem; font-weight: 600; letter-spacing: 0.03em;
       background: rgba(255,255,255,0.06); border: 1px solid var(--border);
       color: var(--muted-light);
     }
     .cs-title {
       font-family: var(--grotesk); font-weight: 700;
-      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      font-size: clamp(1.35rem, 2.3vw, 1.85rem);
       letter-spacing: -0.02em; line-height: 1.2;
       margin-bottom: 12px; color: var(--white);
     }
     .cs-desc {
-      font-size: 0.94rem; color: var(--muted-light); line-height: 1.7;
-      margin-bottom: 24px;
+      font-size: 0.92rem; color: var(--muted-light); line-height: 1.68;
+      margin-bottom: 22px; flex-grow: 1;
     }
+    .cs-desc strong { color: var(--white); font-weight: 600; }
 
-    /* ─── Case Study Visual Mockups / Wireframes ─── */
+    /* Visual Mockups */
     .cs-visual {
-      background: rgba(2,8,18,0.7);
+      background: rgba(2,8,18,0.72);
       border: 1px solid var(--border);
-      border-radius: 14px; padding: 20px; margin-bottom: 24px;
+      border-radius: 14px; padding: 18px; margin-bottom: 22px;
       overflow: hidden; position: relative;
     }
     .cs-visual-header {
       display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 14px; padding-bottom: 10px;
+      margin-bottom: 12px; padding-bottom: 9px;
       border-bottom: 1px solid rgba(255,255,255,0.06);
     }
     .cs-visual-title {
-      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
       text-transform: uppercase; color: var(--teal);
     }
     .cs-visual-dots { display: flex; gap: 5px; }
-    .cs-visual-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.18); }
+    .cs-visual-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(255,255,255,0.18); }
 
-    /* Visual 1: Industrial IoT Telemetry Mockup */
+    /* Visual 1: Telemetry */
     .telemetry-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px;
     }
     .telemetry-stat {
       background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
       border-radius: 8px; padding: 10px;
     }
-    .telemetry-label { font-size: 0.68rem; color: var(--muted); text-transform: uppercase; }
-    .telemetry-val { font-size: 1rem; font-weight: 700; color: var(--white); font-family: var(--grotesk); }
+    .telemetry-label { font-size: 0.66rem; color: var(--muted); text-transform: uppercase; }
+    .telemetry-val { font-size: 0.98rem; font-weight: 700; color: var(--white); font-family: var(--grotesk); margin-top: 2px; }
     .telemetry-val.good { color: #34d399; }
     .telemetry-chart {
-      height: 48px; width: 100%; display: flex; align-items: flex-end; gap: 4px; padding-top: 8px;
+      height: 44px; width: 100%; display: flex; align-items: flex-end; gap: 4px; padding-top: 6px;
     }
     .telemetry-bar {
       flex: 1; border-radius: 3px 3px 0 0; background: linear-gradient(180deg, var(--teal), rgba(14,165,233,0.2));
     }
 
-    /* Visual 2: Credit Risk Terminal Mockup */
+    /* Visual 2: Credit Risk */
     .credit-terminal {
-      display: grid; grid-template-columns: 1fr 1.4fr; gap: 12px; align-items: center;
+      display: grid; grid-template-columns: 1fr 1.35fr; gap: 12px; align-items: center;
     }
     .credit-score-box {
-      background: rgba(139,92,246,0.08); border: 1px solid rgba(139,92,246,0.25);
+      background: rgba(139,92,246,0.08); border: 1px solid rgba(139,92,246,0.28);
       border-radius: 10px; padding: 12px; text-align: center;
     }
-    .score-num { font-size: 1.4rem; font-weight: 800; color: #a78bfa; font-family: var(--grotesk); line-height: 1; margin: 4px 0; }
+    .score-num { font-size: 1.32rem; font-weight: 800; color: #c4b5fd; font-family: var(--grotesk); line-height: 1.1; margin: 4px 0; }
     .credit-breakdown { display: flex; flex-direction: column; gap: 6px; }
-    .credit-row { display: flex; justify-content: space-between; font-size: 0.74rem; color: var(--muted-light); }
+    .credit-row { display: flex; justify-content: space-between; font-size: 0.72rem; color: var(--muted-light); }
     .credit-bar-bg { height: 4px; background: rgba(255,255,255,0.08); border-radius: 2px; overflow: hidden; margin-top: 2px; }
     .credit-bar-fill { height: 100%; border-radius: 2px; background: #8b5cf6; }
 
-    /* Visual 3: FinTech Lending Wireframe Mockup */
-    .lending-wireframe {
-      display: flex; gap: 10px; align-items: center;
-    }
+    /* Visual 3: FinTech Lending */
+    .lending-wireframe { display: flex; gap: 10px; align-items: center; }
     .wireframe-offer {
       flex: 1; background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.25);
       border-radius: 10px; padding: 12px;
     }
-    .wireframe-badge { font-size: 0.68rem; font-weight: 700; color: #34d399; }
-    .wireframe-amt { font-size: 1.3rem; font-weight: 800; color: var(--white); font-family: var(--grotesk); margin: 3px 0; }
-    .wireframe-steps { flex: 1.2; display: flex; flex-direction: column; gap: 6px; font-size: 0.74rem; }
-    .wireframe-step-item {
-      display: flex; align-items: center; gap: 6px; color: var(--muted-light);
-    }
+    .wireframe-badge { font-size: 0.67rem; font-weight: 700; color: #34d399; }
+    .wireframe-amt { font-size: 1.25rem; font-weight: 800; color: var(--white); font-family: var(--grotesk); margin: 3px 0; }
+    .wireframe-steps { flex: 1.2; display: flex; flex-direction: column; gap: 6px; font-size: 0.73rem; }
+    .wireframe-step-item { display: flex; align-items: center; gap: 6px; color: var(--muted-light); }
     .step-check { color: #34d399; font-weight: 800; }
 
-    /* Visual 4: LaunchGuard AI Matrix */
-    .launch-matrix {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;
-    }
+    /* Visual 4: LaunchGuard AI */
+    .launch-matrix { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
     .launch-cat {
       background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 8px; padding: 8px; text-align: center;
+      border-radius: 8px; padding: 9px 6px; text-align: center;
     }
-    .launch-cat-title { font-size: 0.65rem; color: var(--muted); text-transform: uppercase; }
-    .launch-cat-count { font-size: 1.1rem; font-weight: 700; color: #fbbf24; font-family: var(--grotesk); margin-top: 2px; }
+    .launch-cat-title { font-size: 0.63rem; color: var(--muted); text-transform: uppercase; }
+    .launch-cat-count { font-size: 0.98rem; font-weight: 700; color: #fbbf24; font-family: var(--grotesk); margin-top: 3px; }
 
-    /* Visual 5: Food Delivery Teardown Visual */
+    /* Visual 5: Retail Waste & Profit */
+    .retail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .retail-stat {
+      background: rgba(245,158,11,0.06); border: 1px solid rgba(245,158,11,0.22);
+      border-radius: 8px; padding: 10px;
+    }
+    .retail-stat-k { font-size: 0.65rem; color: var(--muted); text-transform: uppercase; }
+    .retail-stat-v { font-family: var(--grotesk); font-size: 1rem; font-weight: 700; color: #fbbf24; margin-top: 3px; }
+
+    /* Visual 6: Food Delivery Teardown */
     .teardown-visual {
-      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
     }
     .streak-card {
       background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.25);
-      border-radius: 10px; padding: 10px 14px;
+      border-radius: 10px; padding: 12px 16px;
     }
-    .streak-title { font-size: 0.75rem; font-weight: 700; color: #f87171; display: flex; align-items: center; gap: 5px; }
-    .meal-planner-row { display: flex; gap: 4px; }
+    .streak-title { font-size: 0.78rem; font-weight: 700; color: #f87171; display: flex; align-items: center; gap: 5px; }
+    .meal-planner-row { display: flex; gap: 6px; flex-wrap: wrap; }
     .meal-day {
       background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 6px; padding: 6px 8px; font-size: 0.7rem; color: var(--muted-light); text-align: center;
+      border-radius: 6px; padding: 7px 11px; font-size: 0.7rem; color: var(--muted-light); text-align: center;
     }
 
-    /* Footer & CTAs of Card */
+    /* Card Footer */
     .cs-footer {
       display: flex; align-items: center; justify-content: space-between;
-      flex-wrap: wrap; gap: 14px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap; gap: 12px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.07);
     }
     .cs-framework { display: flex; flex-wrap: wrap; gap: 5px; }
     .cs-fw-step {
-      font-size: 0.68rem; font-weight: 600; letter-spacing: 0.04em;
-      color: var(--muted-light); padding: 3px 9px;
-      border-radius: 100px; border: 1px solid rgba(255,255,255,0.08);
-    }
-    .cs-fw-step.done {
-      color: var(--teal); border-color: rgba(14,165,233,0.3); background: rgba(14,165,233,0.08);
+      font-size: 0.67rem; font-weight: 600; letter-spacing: 0.04em;
+      color: var(--teal); padding: 3px 9px;
+      border-radius: 100px; border: 1px solid rgba(14,165,233,0.3); background: rgba(14,165,233,0.08);
     }
     .cs-link {
       display: inline-flex; align-items: center; gap: 8px;
-      font-size: 0.84rem; font-weight: 700; letter-spacing: 0.04em;
-      text-transform: uppercase; padding: 10px 22px; border-radius: 10px;
-      transition: all 0.25s ease; border: 1px solid var(--border);
-      color: var(--white);
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em;
+      text-transform: uppercase; padding: 10px 20px; border-radius: 10px;
+      transition: all 0.25s ease; border: 1px solid var(--border-light);
+      color: var(--white); background: transparent; cursor: pointer;
     }
     .cs-link:hover {
       border-color: var(--teal); background: rgba(14,165,233,0.12);
@@ -703,23 +806,23 @@
     .cs-card[data-cs="1"] .cs-card-glow  { background: #0ea5e9; }
     .cs-card[data-cs="2"] .cs-accent-bar { background: linear-gradient(90deg, #8b5cf6, #a78bfa); }
     .cs-card[data-cs="2"] .cs-card-glow  { background: #8b5cf6; }
-    .cs-card[data-cs="3"] .cs-accent-bar { background: linear-gradient(90deg, #10b981, #34d399); }
-    .cs-card[data-cs="3"] .cs-card-glow  { background: #10b981; }
-    .cs-card[data-cs="4"] .cs-accent-bar { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
-    .cs-card[data-cs="4"] .cs-card-glow  { background: #f59e0b; }
-    .cs-card[data-cs="5"] .cs-accent-bar { background: linear-gradient(90deg, #ef4444, #f87171); }
-    .cs-card[data-cs="5"] .cs-card-glow  { background: #ef4444; }
+    .cs-card[data-cs="3"] .cs-accent-bar { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+    .cs-card[data-cs="3"] .cs-card-glow  { background: #f59e0b; }
+    .cs-card[data-cs="4"] .cs-accent-bar { background: linear-gradient(90deg, #10b981, #34d399); }
+    .cs-card[data-cs="4"] .cs-card-glow  { background: #10b981; }
+    .cs-card[data-cs="5"] .cs-accent-bar { background: linear-gradient(90deg, #eab308, #f59e0b); }
+    .cs-card[data-cs="5"] .cs-card-glow  { background: #eab308; }
+    .cs-card[data-cs="6"] .cs-accent-bar { background: linear-gradient(90deg, #ef4444, #f87171); }
+    .cs-card[data-cs="6"] .cs-card-glow  { background: #ef4444; }
 
     /* ═══════════════════════════════════════════
        SKILLS (Evidence-Based Proof Points)
     ═══════════════════════════════════════════ */
     #skills { background: var(--bg2); }
     .skills-layout {
-      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: start;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 44px; align-items: start;
     }
-    .proof-points-list {
-      display: flex; flex-direction: column; gap: 16px;
-    }
+    .proof-points-list { display: flex; flex-direction: column; gap: 14px; }
     .proof-card {
       background: var(--glass2);
       border: 1px solid var(--border);
@@ -733,28 +836,31 @@
     }
     .proof-card-header {
       display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 8px;
+      gap: 10px; flex-wrap: wrap; margin-bottom: 8px;
     }
-    .proof-skill-title {
-      font-size: 0.95rem; font-weight: 700; color: var(--white);
-      display: flex; align-items: center; gap: 8px;
-    }
+    .proof-skill-title { font-size: 0.95rem; font-weight: 700; color: var(--white); }
     .proof-evidence-badge {
-      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em;
+      font-size: 0.67rem; font-weight: 700; letter-spacing: 0.06em;
       text-transform: uppercase; color: var(--teal);
       background: rgba(14,165,233,0.12); padding: 3px 9px; border-radius: 100px;
     }
-    .proof-desc {
-      font-size: 0.88rem; color: var(--muted-light); line-height: 1.6;
-    }
+    .proof-desc { font-size: 0.88rem; color: var(--muted-light); line-height: 1.6; }
     .proof-desc strong { color: var(--white); font-weight: 600; }
 
-    .domain-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+    .skills-stack-box {
+      background: var(--glass); border: 1px solid var(--border);
+      border-radius: 16px; padding: 22px; margin-top: 18px;
+    }
+    .skills-stack-title {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--teal); margin-bottom: 12px;
+    }
+    .domain-tags { display: flex; flex-wrap: wrap; gap: 8px; }
     .domain-tag {
-      padding: 7px 15px; border-radius: 100px;
+      padding: 6px 13px; border-radius: 100px;
       background: var(--glass2); border: 1px solid var(--border);
-      font-size: 0.78rem; font-weight: 600; color: var(--muted-light);
-      transition: all 0.25s ease;
+      font-size: 0.76rem; font-weight: 600; color: var(--muted-light);
+      transition: all 0.2s ease;
     }
     .domain-tag:hover {
       background: rgba(14,165,233,0.1); border-color: rgba(14,165,233,0.4);
@@ -763,33 +869,35 @@
 
     .skills-feature-card {
       background: var(--glass); border: 1px solid var(--border);
-      border-radius: 18px; padding: 28px; margin-bottom: 20px;
+      border-radius: 18px; padding: 26px; margin-bottom: 18px;
     }
+    .skills-feature-card:last-child { margin-bottom: 0; }
     .skills-feature-card h3 {
-      font-family: var(--grotesk); font-size: 1.15rem; font-weight: 700;
-      margin-bottom: 12px; color: var(--white);
+      font-family: var(--grotesk); font-size: 1.12rem; font-weight: 700;
+      margin-bottom: 10px; color: var(--white);
     }
     .skills-feature-card p {
-      font-size: 0.9rem; color: var(--muted-light); line-height: 1.7; margin-bottom: 18px;
+      font-size: 0.89rem; color: var(--muted-light); line-height: 1.68; margin-bottom: 16px;
     }
+    .skills-feature-card p:last-child { margin-bottom: 0; }
     .edu-details {
       background: rgba(14,165,233,0.06); border: 1px solid rgba(14,165,233,0.2);
       border-radius: 10px; padding: 14px;
     }
-    .edu-row { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .edu-row { display: flex; align-items: center; gap: 10px; margin-bottom: 7px; }
     .edu-row:last-child { margin-bottom: 0; }
     .edu-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--teal); flex-shrink: 0; }
-    .edu-text { font-size: 0.84rem; color: var(--muted-light); font-weight: 500; }
+    .edu-text { font-size: 0.83rem; color: var(--muted-light); font-weight: 500; }
 
     /* ═══════════════════════════════════════════
        CONTACT SECTION
     ═══════════════════════════════════════════ */
     #contact {
-      background: var(--bg); text-align: center; padding: 120px 48px;
+      background: var(--bg); text-align: center; padding: 112px 0;
     }
     .contact-tag { justify-content: center; }
     .contact-title {
-      font-family: var(--grotesk); font-size: clamp(2.5rem, 5vw, 4rem);
+      font-family: var(--grotesk); font-size: clamp(2.4rem, 5vw, 3.8rem);
       font-weight: 700; letter-spacing: -0.04em; line-height: 1.1;
       margin-bottom: 18px; max-width: 720px; margin-left: auto; margin-right: auto;
     }
@@ -799,28 +907,27 @@
       background-clip: text;
     }
     .contact-desc {
-      color: var(--muted-light); font-size: 1.05rem; line-height: 1.7;
-      max-width: 520px; margin: 0 auto 40px;
+      color: var(--muted-light); font-size: 1.02rem; line-height: 1.7;
+      max-width: 560px; margin: 0 auto 36px;
     }
     .contact-ctas {
-      display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
-      margin-bottom: 56px;
+      display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+      margin-bottom: 44px;
     }
     .contact-grid {
-      display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;
+      display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;
     }
     .contact-item {
       display: flex; align-items: center; gap: 10px;
       background: var(--glass2); border: 1px solid var(--border);
-      border-radius: 12px; padding: 14px 22px;
-      font-size: 0.9rem; color: var(--muted-light); font-weight: 500;
+      border-radius: 12px; padding: 13px 18px;
+      font-size: 0.87rem; color: var(--muted-light); font-weight: 500;
       transition: all 0.25s ease;
     }
     .contact-item:hover {
       border-color: var(--teal); color: var(--white);
       transform: translateY(-2px); background: rgba(14,165,233,0.06);
     }
-    .contact-item-icon { font-size: 1.1rem; }
 
     /* ═══════════════════════════════════════════
        FOOTER
@@ -828,7 +935,7 @@
     footer {
       background: var(--bg2);
       border-top: 1px solid var(--border);
-      padding: 36px 48px;
+      padding: 34px 48px;
       display: flex; align-items: center; justify-content: space-between;
       flex-wrap: wrap; gap: 16px;
     }
@@ -841,53 +948,115 @@
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-    .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
     .footer-links a {
-      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em;
+      font-size: 0.78rem; font-weight: 600; letter-spacing: 0.05em;
       text-transform: uppercase; color: var(--muted-light);
       transition: color 0.2s ease;
     }
     .footer-links a:hover { color: var(--teal); }
-    .footer-copy {
-      font-size: 0.8rem; color: var(--muted);
+    .footer-copy { font-size: 0.78rem; color: var(--muted); }
+
+    /* ═══════════════════════════════════════════
+       PROJECT BREAKDOWN MODAL (Retail Waste)
+    ═══════════════════════════════════════════ */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 9500;
+      background: rgba(2,8,18,0.82); backdrop-filter: blur(10px);
+      display: flex; align-items: center; justify-content: center;
+      padding: 24px;
+      opacity: 0; visibility: hidden; pointer-events: none;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
     }
+    .modal-backdrop.open { opacity: 1; visibility: visible; pointer-events: auto; }
+    .modal-panel {
+      width: 100%; max-width: 720px; max-height: 88vh; overflow-y: auto;
+      background: #071426; border: 1px solid var(--border-light);
+      border-radius: 20px; padding: 32px;
+      box-shadow: 0 28px 80px rgba(0,0,0,0.7);
+      position: relative;
+    }
+    .modal-close {
+      position: absolute; top: 20px; right: 20px;
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--glass2); border: 1px solid var(--border);
+      color: var(--white); font-size: 1.2rem; line-height: 1;
+      display: flex; align-items: center; justify-content: center; cursor: pointer;
+    }
+    .modal-close:hover { border-color: var(--teal); background: rgba(14,165,233,0.14); }
+    .modal-kicker {
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
+      text-transform: uppercase; color: #fbbf24; margin-bottom: 8px;
+    }
+    .modal-title {
+      font-family: var(--grotesk); font-size: 1.65rem; font-weight: 700;
+      color: var(--white); margin-bottom: 12px; padding-right: 40px;
+    }
+    .modal-lead { font-size: 0.94rem; color: var(--muted-light); line-height: 1.7; margin-bottom: 22px; }
+    .modal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 22px; }
+    .modal-kpi {
+      background: var(--glass2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px;
+    }
+    .modal-kpi-v { font-family: var(--grotesk); font-size: 1.25rem; font-weight: 700; color: #fbbf24; }
+    .modal-kpi-l { font-size: 0.74rem; color: var(--muted); margin-top: 2px; }
+    .modal-section { margin-bottom: 18px; }
+    .modal-section h4 {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: var(--teal); margin-bottom: 8px;
+    }
+    .modal-section p, .modal-section li {
+      font-size: 0.88rem; color: var(--muted-light); line-height: 1.65;
+    }
+    .modal-section ul { display: flex; flex-direction: column; gap: 6px; }
+    .modal-section li { padding-left: 14px; position: relative; }
+    .modal-section li::before { content: '▹'; position: absolute; left: 0; color: #fbbf24; }
 
     /* ═══════════════════════════════════════════
        RESPONSIVE BREAKPOINTS
     ═══════════════════════════════════════════ */
     @media (max-width: 992px) {
-      .hero-layout { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+      .hero-layout { grid-template-columns: 1fr; gap: 36px; text-align: center; }
       .hero-content { margin: 0 auto; }
       .hero-eyebrow { justify-content: center; }
       .hero-ctas { justify-content: center; }
+      .hero-proof-strip { justify-content: center; }
       .hero-profile-card { max-width: 440px; margin: 0 auto; width: 100%; }
       .about-grid { grid-template-columns: 1fr; }
+      .timeline-grid { grid-template-columns: 1fr; }
       .cs-grid-2 { grid-template-columns: 1fr; }
       .skills-layout { grid-template-columns: 1fr; }
+      .telemetry-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 768px) {
-      #nav { padding: 14px 24px; }
-      #nav.scrolled { padding: 12px 24px; }
+      #nav { padding: 14px 20px; }
+      #nav.scrolled { padding: 12px 20px; }
       .nav-links, .nav-actions .nav-contact-btn { display: none; }
       .nav-toggle { display: flex; }
-      .container { padding: 0 24px; }
-      section { padding: 80px 0; }
+      .container { padding: 0 20px; }
+      section { padding: 76px 0; }
       .about-cards { grid-template-columns: 1fr; }
       .stats-grid { grid-template-columns: 1fr 1fr; }
-      footer { flex-direction: column; text-align: center; padding: 28px 24px; }
+      .launch-matrix { grid-template-columns: repeat(2, 1fr); }
+      .credit-terminal { grid-template-columns: 1fr; }
+      .lending-wireframe { flex-direction: column; align-items: stretch; }
+      .modal-grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; text-align: center; padding: 28px 20px; }
       .footer-links { justify-content: center; }
     }
     @media (max-width: 480px) {
       .hero-ctas { flex-direction: column; width: 100%; }
       .btn-resume, .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
       .stats-grid { grid-template-columns: 1fr; }
-      .contact-ctas { flex-direction: column; }
+      .retail-grid { grid-template-columns: 1fr; }
+      .contact-ctas { flex-direction: column; padding: 0 4px; }
+      .cs-card { padding: 24px 20px; }
     }
   </style>
 </head>
 <body>
 
-<!-- LOADER (Ultra fast 300ms) -->
+<!-- LOADER (Ultra fast 250ms) -->
 <div id="loader">
   <img src="kartik-headshot.jpg" alt="Kartik Mankar" class="loader-avatar" />
   <div class="loader-track"><div class="loader-fill"></div></div>
@@ -897,7 +1066,7 @@
 <!-- SCROLL PROGRESS -->
 <div class="scroll-progress" id="scrollProgress"></div>
 
-<!-- CUSTOM CURSOR (Active only on mouse/desktop) -->
+<!-- CUSTOM CURSOR (Desktop / fine pointer only) -->
 <div class="cursor-dot" id="cursorDot"></div>
 <div class="cursor-ring" id="cursorRing"></div>
 
@@ -908,23 +1077,23 @@
       <img src="kartik-headshot.jpg" alt="Kartik Mankar" class="nav-avatar" />
       <div class="nav-brand">
         <span class="nav-logo-text">Kartik Mankar</span>
-        <span class="nav-role-text">Product Manager</span>
+        <span class="nav-role-text">Associate &amp; Technical PM</span>
       </div>
     </a>
   </div>
-  
+
   <div class="nav-links">
     <a href="#about">About</a>
-    <a href="#work">Case Studies</a>
+    <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
     <a href="#skills">Skills</a>
     <a href="#contact">Contact</a>
   </div>
 
   <div class="nav-actions">
-    <!-- Prominent Resume Button in Nav -->
-    <a href="Kartik_Mankar_Resume.pdf" target="_blank" class="nav-resume-btn" download>
+    <a href="kartik%20mankar%20cv.pdf" target="_blank" class="nav-resume-btn" download="kartik mankar cv.pdf">
       <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-      Resume (PDF)
+      CV (PDF)
     </a>
     <a href="mailto:mankarkartik24@gmail.com" class="nav-contact-btn">Get in Touch</a>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
@@ -936,12 +1105,13 @@
 <!-- MOBILE DRAWER MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about" class="mobile-link">About Kartik</a>
-  <a href="#work" class="mobile-link">Case Studies (5)</a>
+  <a href="#experience" class="mobile-link">Experience</a>
+  <a href="#work" class="mobile-link">Case Studies &amp; Builds (6)</a>
   <a href="#skills" class="mobile-link">Skills &amp; Evidence</a>
   <a href="#contact" class="mobile-link">Contact</a>
-  <a href="Kartik_Mankar_Resume.pdf" target="_blank" class="mobile-resume" download>
+  <a href="kartik%20mankar%20cv.pdf" target="_blank" class="mobile-resume" download="kartik mankar cv.pdf">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-    Download Resume (PDF)
+    Download CV (PDF)
   </a>
 </div>
 
@@ -949,210 +1119,296 @@
 <section id="hero">
   <canvas id="heroCanvas"></canvas>
   <div class="hero-overlay"></div>
-  
+
   <div class="hero-layout">
     <div class="hero-content">
       <div class="hero-eyebrow">
         <span class="hero-eyebrow-line"></span>
-        <span>MBA (Data Science &amp; AI) · IIT Mandi &nbsp;·&nbsp; Product Manager</span>
+        <span>Associate Product Manager &nbsp;·&nbsp; MBA (DS &amp; AI), IIT Mandi</span>
       </div>
-      
+
       <h1 class="hero-name">
         <span class="line1">KARTIK</span>
         <span class="line2">MANKAR</span>
       </h1>
-      
+
       <p class="hero-sub">
-        I build products at the intersection of <strong>customer pain</strong>, <strong>data modeling</strong>, and <strong>systems engineering</strong> — taking initiatives from plant-floor discovery to shipped business impact.
+        Product Manager &amp; <strong>Product Owner</strong> with <strong>3 years at an AI-led industrial SaaS startup (Haber)</strong>, taking flagship B2B products from PRD and customer discovery to Agile delivery, ML model validation, and full-stack AI builds.
       </p>
-      
+
       <div class="hero-ctas">
-        <!-- Prominent Download Resume Button in Hero -->
-        <a href="Kartik_Mankar_Resume.pdf" target="_blank" class="btn-resume" download>
+        <a href="kartik%20mankar%20cv.pdf" target="_blank" class="btn-resume" download="kartik mankar cv.pdf">
           <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-          Download Resume (PDF)
+          Download CV (PDF)
         </a>
-        <a href="#work" class="btn-primary">View Case Studies</a>
-        <a href="case-study-haber.html" class="btn-secondary">Shipped at Haber Technologies →</a>
+        <a href="#work" class="btn-primary">Explore Case Studies</a>
+        <a href="case-study-haber.html" class="btn-secondary">Shipped at Haber →</a>
+      </div>
+
+      <div class="hero-proof-strip">
+        <div class="hero-proof-item"><strong>3 Yrs</strong><span>Product Owner · Haber</span></div>
+        <div class="hero-proof-item"><strong>100+</strong><span>Customer Discovery Calls</span></div>
+        <div class="hero-proof-item"><strong>15–20%</strong><span>Chemical Usage Cut</span></div>
+        <div class="hero-proof-item"><strong>10+</strong><span>Live Industrial Plants</span></div>
       </div>
     </div>
 
-    <!-- Real Headshot Profile Card in Hero -->
+    <!-- Profile Card -->
     <div class="hero-profile-card">
       <div class="hero-photo-wrap">
-        <img src="kartik-headshot.jpg" alt="Kartik Mankar — Product Manager" class="hero-photo-img" />
+        <img src="kartik-headshot.jpg" alt="Kartik Mankar — Associate &amp; Technical Product Manager" class="hero-photo-img" />
         <div class="hero-status-pill">
           <div class="pulse-dot"></div>
-          Open to PM / APM Roles
+          Seeking APM / Technical PM Roles
         </div>
       </div>
       <div class="hero-profile-name">Kartik Mankar</div>
-      <div class="hero-profile-degree">MBA in Data Science &amp; AI · IIT Mandi</div>
-      
+      <div class="hero-profile-degree">MBA in Data Science &amp; AI · IIT Mandi (2025–2027)</div>
+
       <div class="hero-profile-highlights">
         <div class="hero-profile-tag">
-          <span>Role:</span> Product Analyst, Haber ('22–'25)
+          <span>Prev Role:</span> Associate Product Manager, Haber ('22–'25)
         </div>
         <div class="hero-profile-tag">
-          <span>Flagship:</span> Kaiznn &amp; Mt. Fuji (AI Automation)
+          <span>Products:</span> Kaiznn &amp; Mt. Fuji (B2B Industrial AI)
+        </div>
+        <div class="hero-profile-tag">
+          <span>Builds:</span> LaunchGuard AI · Credit Risk Centre
         </div>
         <div class="hero-profile-tag">
           <span>Degrees:</span> MBA (IIT Mandi) · B.Tech (Anna Univ)
         </div>
-        <div class="hero-profile-tag">
-          <span>Base:</span> India · Open to Relocate / Remote
-        </div>
+      </div>
+
+      <div class="hero-profile-links">
+        <a href="https://linkedin.com/in/kartik-mankar-632b09203" target="_blank" rel="noopener" class="hero-social-btn">
+          LinkedIn ↗
+        </a>
+        <a href="https://github.com/KartikMankar24" target="_blank" rel="noopener" class="hero-social-btn">
+          GitHub ↗
+        </a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ABOUT -->
+<!-- ABOUT & EXPERIENCE -->
 <section id="about">
   <div class="container">
-    <div class="section-header">
+    <div class="section-header reveal-item">
       <div class="section-tag">01 / About Me</div>
-      <h2 class="section-title">The PM behind the work</h2>
+      <h2 class="section-title">From plant-floor discovery<br>to shipped AI &amp; SaaS products.</h2>
     </div>
+
     <div class="about-grid">
-      <div class="about-left">
+      <div class="about-left reveal-item">
         <p class="about-statement">
-          I am an <strong>MBA student in Data Science &amp; AI at IIT Mandi</strong> (7.24 CGPA; B.Tech Chemical Engineering from Anna University, 8.01 CGPA) with 3 years of full-time professional experience as a <strong>Product Analyst at Haber Technologies</strong> (July 2022 – July 2025).<br><br>
-          At Haber, I owned the end-to-end product lifecycle for two flagship industrial AI products (<strong>Kaiznn</strong> and <strong>Mt. Fuji</strong>). I led 100+ on-site customer discovery interactions across paper and water treatment plants, authored PRDs, partnered with data science to validate ML chemical dosing models (reducing chemical consumption by 15–20% and costs by 12–15%), and shipped real-time operational analytics dashboards tracking 15+ critical plant KPIs.
+          I am an <strong>MBA (Data Science &amp; AI) candidate at IIT Mandi</strong> (CGPA 7.24/10; B.Tech Chemical Engineering, Anna University, CGPA 8.01/10) with <strong>3 years of experience as an Associate Product Manager (Product Owner) at Haber</strong>.<br><br>
+          At Haber, I owned the end-to-end product lifecycle for two flagship B2B products — <strong>Kaiznn</strong> and <strong>Mt. Fuji</strong> — from PRD authoring, backlog prioritization, and Agile sprint validation to GTM rollout across 10+ industrial plants. Partnering with engineering and data science teams, I turned 100+ on-site customer discovery interactions into roadmap priorities, shipped dashboards tracking 15+ plant KPIs, and validated ML chemical dosing models that improved accuracy by <strong>8%</strong> and cut chemical consumption by <strong>15–20%</strong>.
         </p>
+
         <div class="about-cards">
           <div class="about-card">
             <div class="about-card-title">Education</div>
-            <div class="about-card-value">MBA (DS &amp; AI) · IIT Mandi<br><small style="color:var(--muted);font-size:0.75rem;">B.Tech Chemical · Anna Univ</small></div>
+            <div class="about-card-value">
+              MBA (DS &amp; AI) · IIT Mandi
+              <span class="about-card-sub">2025–2027 · CGPA 7.24 | B.Tech Anna Univ · 8.01</span>
+            </div>
           </div>
           <div class="about-card">
-            <div class="about-card-title">Experience</div>
-            <div class="about-card-value">Product Analyst<br>Haber (July '22 – July '25)</div>
+            <div class="about-card-title">Core Experience</div>
+            <div class="about-card-value">
+              Associate Product Manager
+              <span class="about-card-sub">Haber · Product Owner (Jul '22 – Jul '25)</span>
+            </div>
           </div>
           <div class="about-card">
-            <div class="about-card-title">Flagship Products</div>
-            <div class="about-card-value">Kaiznn &amp; Mt. Fuji<br><small style="color:var(--teal);font-size:0.75rem;">AI Industrial Automation</small></div>
+            <div class="about-card-title">Recent Internship</div>
+            <div class="about-card-value">
+              Marketing Intern · GTM
+              <span class="about-card-sub">Agile Capital Services (May – Jul '26)</span>
+            </div>
           </div>
           <div class="about-card">
             <div class="about-card-title">Target Roles</div>
-            <div class="about-card-value">Product Manager · APM · Technical PM</div>
+            <div class="about-card-value">
+              APM &amp; Technical PM
+              <span class="about-card-sub">B2B SaaS · AI Systems · FinTech</span>
+            </div>
           </div>
         </div>
       </div>
-      <div class="about-right">
+
+      <div class="about-right reveal-item">
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-num">100+</div>
-            <div class="stat-label">On-Site Customer Interviews</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">10+</div>
-            <div class="stat-label">Industrial Plant Deployments</div>
+            <div class="stat-label">On-Site Discovery Interactions</div>
           </div>
           <div class="stat-card">
             <div class="stat-num">15–20%</div>
             <div class="stat-label">Chemical Consumption Cut</div>
           </div>
           <div class="stat-card">
-            <div class="stat-num">30%</div>
-            <div class="stat-label">Faster Customer Onboarding</div>
+            <div class="stat-num">12–15%</div>
+            <div class="stat-label">Chemical Cost Reduction</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">+8%</div>
+            <div class="stat-label">ML Dosing Accuracy Lift</div>
           </div>
         </div>
+
         <div class="pm-approach">
-          <div class="pm-approach-label">Structured Product Thinking Framework</div>
+          <div class="pm-approach-label">End-to-End Product Execution Framework</div>
           <div class="pm-steps-row">
             <span class="pm-step-pill">Problem</span>
             <span class="pm-step-pill">Users</span>
-            <span class="pm-step-pill">Research</span>
+            <span class="pm-step-pill">Discovery</span>
             <span class="pm-step-pill">Insight</span>
-            <span class="pm-step-pill">Opportunity</span>
+            <span class="pm-step-pill">PRD / BRD</span>
             <span class="pm-step-pill">Prioritization</span>
-            <span class="pm-step-pill">Solution</span>
-            <span class="pm-step-pill">Prototype</span>
+            <span class="pm-step-pill">Agile Sprints</span>
+            <span class="pm-step-pill">ML Validation</span>
             <span class="pm-step-pill">Metrics</span>
-            <span class="pm-step-pill">Experiment</span>
-            <span class="pm-step-pill">Result</span>
+            <span class="pm-step-pill">A/B Experiment</span>
+            <span class="pm-step-pill">GTM Impact</span>
           </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience Timeline -->
+    <div class="timeline-block reveal-item" id="experience">
+      <div class="timeline-header">
+        <h3 class="timeline-heading">Professional Experience</h3>
+        <span class="timeline-sub">3+ years spanning Product Ownership, GTM Strategy, and Industrial Analytics</span>
+      </div>
+
+      <div class="timeline-grid">
+        <div class="exp-card">
+          <div class="exp-top">
+            <span class="exp-period">May 2026 – Jul 2026</span>
+            <span class="exp-loc">New Delhi</span>
+          </div>
+          <div>
+            <div class="exp-role">Marketing Intern</div>
+            <div class="exp-company">Agile Capital Services</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Supported go-to-market activities for customized financial and recruitment solutions.</li>
+            <li>Executed client outreach and structured market research that informed lead-generation and customer-engagement initiatives.</li>
+          </ul>
+        </div>
+
+        <div class="exp-card featured-exp">
+          <div class="exp-top">
+            <span class="exp-period">Jul 2022 – Jul 2025</span>
+            <span class="exp-loc">Pune, Maharashtra</span>
+          </div>
+          <div>
+            <div class="exp-role">Associate Product Manager</div>
+            <div class="exp-company">Haber · Product Owner (Kaiznn &amp; Mt. Fuji)</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Owned full SDLC for 2 flagship B2B products: PRDs, backlog prioritization, user stories, acceptance criteria, Agile sprints, and GTM launch.</li>
+            <li>Led 100+ on-site VoC discovery calls and competitor assessments; delivered AI optimization across 10+ plants (15–20% consumption cut).</li>
+            <li>Shipped real-time dashboards across 15+ plant KPIs and validated ML dosing models (+8% accuracy, 12–15% cost savings).</li>
+          </ul>
+        </div>
+
+        <div class="exp-card">
+          <div class="exp-top">
+            <span class="exp-period">Apr 2022 – Jul 2022</span>
+            <span class="exp-loc">Pune, Maharashtra</span>
+          </div>
+          <div>
+            <div class="exp-role">Process Engineering Intern</div>
+            <div class="exp-company">Haber</div>
+          </div>
+          <ul class="exp-bullets">
+            <li>Monitored real-time product dashboards across 6+ paper-industry plants, tracking critical process parameters and flagging issues proactively.</li>
+            <li>Authored a competitive benchmarking report across live client sites, surfacing 3 process improvements adopted into the product backlog.</li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- WORK / CASE STUDIES -->
+<!-- WORK / CASE STUDIES & PRODUCT BUILDS -->
 <section id="work">
   <div class="container">
-    <div class="section-header">
-      <div class="section-tag">02 / Selected Case Studies</div>
-      <h2 class="section-title">Five case studies.<br>Clear narrative &amp; proof of work.</h2>
-      <p class="section-desc">Every case study follows a rigorous end-to-end framework — clearly labeled so recruiters can distinguish shipped enterprise work from analytical concepts.</p>
+    <div class="section-header reveal-item">
+      <div class="section-tag">02 / Selected Work &amp; Product Builds</div>
+      <h2 class="section-title">Shipped enterprise products,<br>full-stack AI builds &amp; case studies.</h2>
+      <p class="section-desc">Each initiative is clearly tagged so hiring managers can distinguish shipped B2B ownership, working full-stack/data builds, and product strategy teardowns.</p>
     </div>
 
-    <!-- Case Study Grid -->
     <div class="work-grid">
-      
-      <!-- CS01: Flagship Shipped Product -->
-      <div class="cs-card featured" data-cs="1">
+
+      <!-- 01: Haber Flagship -->
+      <div class="cs-card featured reveal-item" data-cs="1">
         <div class="cs-accent-bar"></div>
         <div class="cs-card-glow"></div>
         <div class="cs-card-inner">
           <div class="cs-meta">
-            <span class="cs-number">Case Study 01 · Flagship Project</span>
-            <!-- Visible Status Tag -->
+            <span class="cs-number">Case Study 01 · Flagship Ownership</span>
             <span class="cs-status-tag status-shipped">Shipped · Real Product</span>
           </div>
-          
-          <div class="cs-domains">
-            <span class="cs-domain">Industrial Automation</span>
-            <span class="cs-domain">Water &amp; Process Optimization</span>
-            <span class="cs-domain">B2B SaaS</span>
-            <span class="cs-domain">Enterprise Deployment</span>
-          </div>
-          
-          <h3 class="cs-title">Industrial AI Product — Haber Technologies</h3>
-          <p class="cs-desc">Product Analyst ownership across 2 flagship products (<strong>Kaiznn</strong> &amp; <strong>Mt. Fuji</strong>). How 100+ on-site discovery sessions, PRDs, and ML model validation drove 15–20% chemical reduction and 30% onboarding time improvement across 10+ industrial plants.</p>
 
-          <!-- Visual Preview: Telemetry Dashboard -->
+          <div class="cs-domains">
+            <span class="cs-domain">Associate Product Manager</span>
+            <span class="cs-domain">B2B Industrial AI SaaS</span>
+            <span class="cs-domain">Kaiznn &amp; Mt. Fuji</span>
+            <span class="cs-domain">ML Model Validation</span>
+          </div>
+
+          <h3 class="cs-title">Industrial AI Product Lifecycle — Haber</h3>
+          <p class="cs-desc">End-to-end Product Owner accountability for <strong>Kaiznn</strong> and <strong>Mt. Fuji</strong> across 10+ industrial plants. Synthesized 100+ on-site discovery interactions into PRDs and prioritized backlogs, shipped real-time KPI dashboards (15+ plant KPIs), and validated ML dosing models for <strong>+8% dosing accuracy</strong>, <strong>15–20% lower chemical usage</strong>, and <strong>12–15% cost savings</strong>.</p>
+
           <div class="cs-visual">
             <div class="cs-visual-header">
-              <span class="cs-visual-title">Live Telemetry &amp; Dosing Engine UI Preview</span>
+              <span class="cs-visual-title">Kaiznn &amp; Mt. Fuji — Live Plant Telemetry &amp; Dosing Engine</span>
               <div class="cs-visual-dots"><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div></div>
             </div>
             <div class="telemetry-grid">
               <div class="telemetry-stat">
-                <div class="telemetry-label">Chemical Dosage</div>
-                <div class="telemetry-val good">-18.4%</div>
+                <div class="telemetry-label">Chemical Usage</div>
+                <div class="telemetry-val good">-15–20%</div>
               </div>
               <div class="telemetry-stat">
                 <div class="telemetry-label">Dosing Accuracy</div>
-                <div class="telemetry-val">99.2%</div>
+                <div class="telemetry-val good">+8% Lift</div>
               </div>
               <div class="telemetry-stat">
-                <div class="telemetry-label">Sensor Telemetry</div>
-                <div class="telemetry-val">Live (2s)</div>
+                <div class="telemetry-label">Chemical Cost</div>
+                <div class="telemetry-val good">-12–15%</div>
+              </div>
+              <div class="telemetry-stat">
+                <div class="telemetry-label">Tracked KPIs</div>
+                <div class="telemetry-val">15+ Live</div>
               </div>
             </div>
             <div class="telemetry-chart">
-              <div class="telemetry-bar" style="height: 60%;"></div>
-              <div class="telemetry-bar" style="height: 75%;"></div>
-              <div class="telemetry-bar" style="height: 50%;"></div>
-              <div class="telemetry-bar" style="height: 85%;"></div>
-              <div class="telemetry-bar" style="height: 70%;"></div>
-              <div class="telemetry-bar" style="height: 90%;"></div>
-              <div class="telemetry-bar" style="height: 65%;"></div>
-              <div class="telemetry-bar" style="height: 45%;"></div>
+              <div class="telemetry-bar" style="height: 58%;"></div>
+              <div class="telemetry-bar" style="height: 76%;"></div>
+              <div class="telemetry-bar" style="height: 52%;"></div>
+              <div class="telemetry-bar" style="height: 88%;"></div>
+              <div class="telemetry-bar" style="height: 72%;"></div>
+              <div class="telemetry-bar" style="height: 92%;"></div>
+              <div class="telemetry-bar" style="height: 66%;"></div>
+              <div class="telemetry-bar" style="height: 82%;"></div>
             </div>
           </div>
 
           <div class="cs-footer">
             <div class="cs-framework">
-              <span class="cs-fw-step done">Problem</span>
-              <span class="cs-fw-step done">Users</span>
-              <span class="cs-fw-step done">Discovery</span>
-              <span class="cs-fw-step done">My Role</span>
-              <span class="cs-fw-step done">Solution</span>
-              <span class="cs-fw-step done">Metrics</span>
-              <span class="cs-fw-step done">Result</span>
+              <span class="cs-fw-step">100+ VoC Calls</span>
+              <span class="cs-fw-step">PRDs &amp; Backlog</span>
+              <span class="cs-fw-step">Agile Delivery</span>
+              <span class="cs-fw-step">ML Validation</span>
+              <span class="cs-fw-step">10+ Plants</span>
             </div>
             <a href="case-study-haber.html" class="cs-link">
               View Case Study
@@ -1162,55 +1418,52 @@
         </div>
       </div>
 
-      <!-- CS02 + CS03 Grid -->
+      <!-- Row 2: Credit Risk + LaunchGuard AI (Working Product Builds) -->
       <div class="cs-grid-2">
-        
-        <!-- CS02: Credit Risk -->
-        <div class="cs-card" data-cs="2">
+
+        <!-- 02: Credit Risk Command Centre -->
+        <div class="cs-card reveal-item" data-cs="2">
           <div class="cs-accent-bar"></div>
           <div class="cs-card-glow"></div>
           <div class="cs-card-inner">
             <div class="cs-meta">
-              <span class="cs-number">Case Study 02</span>
-              <!-- Visible Status Tag -->
-              <span class="cs-status-tag status-concept">Concept Project</span>
+              <span class="cs-number">Project 02</span>
+              <span class="cs-status-tag status-build">Product Build · End-to-End</span>
             </div>
             <div class="cs-domains">
-              <span class="cs-domain">FinTech</span>
-              <span class="cs-domain">B2B SaaS</span>
-              <span class="cs-domain">Product Strategy</span>
+              <span class="cs-domain">PRD &amp; OKRs</span>
+              <span class="cs-domain">Node.js</span>
+              <span class="cs-domain">HTML/CSS/JS</span>
+              <span class="cs-domain">FinTech Risk</span>
             </div>
-            <h3 class="cs-title">Credit Risk Command Center</h3>
-            <p class="cs-desc">Designing a unified single-pane decision platform for NBFC credit underwriting analysts to eliminate 4–6 tool context switches and cut review time by 40%.</p>
+            <h3 class="cs-title">Enterprise Credit Risk Command Centre</h3>
+            <p class="cs-desc">Authored the PRD, roadmap, user stories, and OKRs for a Salesforce FS Cloud/ServiceNow-style risk platform, then built the case/queue engine, disposition workflows, audit trail, RBAC, and a <strong>Node.js pipeline calibrating 307,511 Kaggle Home Credit applicants (8.07% true default rate)</strong>.</p>
 
-            <!-- Visual Preview: Terminal Dashboard -->
             <div class="cs-visual">
               <div class="cs-visual-header">
-                <span class="cs-visual-title" style="color: #a78bfa;">Underwriting Dashboard Wireframe</span>
+                <span class="cs-visual-title" style="color: #c4b5fd;">Calibrated Risk Pipeline &amp; Queue Engine</span>
                 <div class="cs-visual-dots"><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div></div>
               </div>
               <div class="credit-terminal">
                 <div class="credit-score-box">
-                  <div style="font-size:0.65rem; color: var(--muted); text-transform:uppercase;">Risk Score</div>
-                  <div class="score-num">742</div>
-                  <div style="font-size:0.68rem; color:#34d399; font-weight:700;">Approved (P0)</div>
+                  <div style="font-size:0.64rem; color: var(--muted); text-transform:uppercase;">Default Rate</div>
+                  <div class="score-num">8.07%</div>
+                  <div style="font-size:0.67rem; color:#34d399; font-weight:700;">307,511 Applicants</div>
                 </div>
                 <div class="credit-breakdown">
-                  <div class="credit-row"><span>Bureau History</span><span>94%</span></div>
+                  <div class="credit-row"><span>Queue &amp; Disposition Engine</span><span>RBAC</span></div>
                   <div class="credit-bar-bg"><div class="credit-bar-fill" style="width: 94%;"></div></div>
-                  <div class="credit-row"><span>Income Stability</span><span>82%</span></div>
-                  <div class="credit-bar-bg"><div class="credit-bar-fill" style="width: 82%;"></div></div>
+                  <div class="credit-row"><span>Immutable Audit Trail</span><span>100%</span></div>
+                  <div class="credit-bar-bg"><div class="credit-bar-fill" style="width: 100%;"></div></div>
                 </div>
               </div>
             </div>
 
             <div class="cs-footer">
               <div class="cs-framework">
-                <span class="cs-fw-step done">Problem</span>
-                <span class="cs-fw-step done">Research</span>
-                <span class="cs-fw-step done">RICE P0</span>
-                <span class="cs-fw-step done">Wireframes</span>
-                <span class="cs-fw-step done">Metrics</span>
+                <span class="cs-fw-step">PRD &amp; OKRs</span>
+                <span class="cs-fw-step">Node.js ETL</span>
+                <span class="cs-fw-step">RBAC &amp; Audit</span>
               </div>
               <a href="case-study-credit-risk.html" class="cs-link">
                 View Case Study
@@ -1220,113 +1473,54 @@
           </div>
         </div>
 
-        <!-- CS03: FinTech Loan Funnel -->
-        <div class="cs-card" data-cs="3">
+        <!-- 03: LaunchGuard AI -->
+        <div class="cs-card reveal-item" data-cs="3">
           <div class="cs-accent-bar"></div>
           <div class="cs-card-glow"></div>
           <div class="cs-card-inner">
             <div class="cs-meta">
-              <span class="cs-number">Case Study 03</span>
-              <!-- Visible Status Tag -->
-              <span class="cs-status-tag status-concept">Concept Project</span>
+              <span class="cs-number">Project 03</span>
+              <span class="cs-status-tag status-build">Full-Stack AI Build</span>
             </div>
             <div class="cs-domains">
-              <span class="cs-domain">Consumer FinTech</span>
-              <span class="cs-domain">Growth &amp; Analytics</span>
-              <span class="cs-domain">UX Optimization</span>
-            </div>
-            <h3 class="cs-title">FinTech Loan Funnel Optimization</h3>
-            <p class="cs-desc">Mapping drop-off friction points in consumer lending and introducing Account Aggregator (AA) verification + eligibility-first design to unlock a projected 20–25% conversion lift.</p>
-
-            <!-- Visual Preview: Mobile Wireframe -->
-            <div class="cs-visual">
-              <div class="cs-visual-header">
-                <span class="cs-visual-title" style="color: #34d399;">AA Verification &amp; Offer Screen</span>
-                <div class="cs-visual-dots"><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div></div>
-              </div>
-              <div class="lending-wireframe">
-                <div class="wireframe-offer">
-                  <div class="wireframe-badge">● Eligible Offer</div>
-                  <div class="wireframe-amt">₹2.5L</div>
-                  <div style="font-size:0.68rem; color:var(--muted);">18% p.a. pre-approved</div>
-                </div>
-                <div class="wireframe-steps">
-                  <div class="wireframe-step-item"><span class="step-check">✓</span> 3-Tap AA Connect</div>
-                  <div class="wireframe-step-item"><span class="step-check">✓</span> No PDF Upload Needed</div>
-                  <div class="wireframe-step-item"><span class="step-check">✓</span> Instant Decision</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="cs-footer">
-              <div class="cs-framework">
-                <span class="cs-fw-step done">Funnel Map</span>
-                <span class="cs-fw-step done">AA Design</span>
-                <span class="cs-fw-step done">Prototypes</span>
-                <span class="cs-fw-step done">A/B Plan</span>
-              </div>
-              <a href="case-study-fintech.html" class="cs-link">
-                View Case Study
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- CS04 + CS05 Grid -->
-      <div class="cs-grid-2">
-        
-        <!-- CS04: LaunchGuard AI -->
-        <div class="cs-card" data-cs="4">
-          <div class="cs-accent-bar"></div>
-          <div class="cs-card-glow"></div>
-          <div class="cs-card-inner">
-            <div class="cs-meta">
-              <span class="cs-number">Case Study 04</span>
-              <!-- Visible Status Tag -->
-              <span class="cs-status-tag status-concept">Concept Project</span>
-            </div>
-            <div class="cs-domains">
-              <span class="cs-domain">AI Product</span>
-              <span class="cs-domain">Technical PM</span>
-              <span class="cs-domain">B2B SaaS</span>
+              <span class="cs-domain">Next.js &amp; TypeScript</span>
+              <span class="cs-domain">FastAPI</span>
+              <span class="cs-domain">PostgreSQL</span>
+              <span class="cs-domain">Docker</span>
             </div>
             <h3 class="cs-title">LaunchGuard AI</h3>
-            <p class="cs-desc">An AI-powered product launch risk management platform that parses launch PRDs, identifies unread failure signals across 4 categories, and tracks team go-live readiness.</p>
+            <p class="cs-desc">Architected and built a full-stack <strong>Product Delivery Operating System</strong> unifying sprint execution, product strategy, and documentation on PostgreSQL — powered by a <strong>Multi-Agent AI Governance Engine</strong> that audits PRDs for edge cases, analyses sprint velocity, and computes <strong>Deployment Confidence scores</strong>.</p>
 
-            <!-- Visual Preview: Launch Risk Matrix -->
             <div class="cs-visual">
               <div class="cs-visual-header">
-                <span class="cs-visual-title" style="color: #fbbf24;">AI Risk Matrix Taxonomy</span>
+                <span class="cs-visual-title" style="color: #fbbf24;">Multi-Agent Governance Telemetry</span>
                 <div class="cs-visual-dots"><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div></div>
               </div>
               <div class="launch-matrix">
                 <div class="launch-cat">
-                  <div class="launch-cat-title">Technical</div>
-                  <div class="launch-cat-count" style="color:#f87171;">3 High</div>
+                  <div class="launch-cat-title">Confidence</div>
+                  <div class="launch-cat-count" style="color:#34d399;">94%</div>
                 </div>
                 <div class="launch-cat">
-                  <div class="launch-cat-title">GTM</div>
-                  <div class="launch-cat-count" style="color:#fbbf24;">5 Med</div>
+                  <div class="launch-cat-title">PRD Audit</div>
+                  <div class="launch-cat-count" style="color:#fbbf24;">Edge Cases</div>
                 </div>
                 <div class="launch-cat">
-                  <div class="launch-cat-title">Metrics</div>
-                  <div class="launch-cat-count" style="color:#a78bfa;">2 Gaps</div>
+                  <div class="launch-cat-title">Velocity</div>
+                  <div class="launch-cat-count" style="color:#38bdf8;">Sprint AI</div>
                 </div>
                 <div class="launch-cat">
-                  <div class="launch-cat-title">Comms</div>
-                  <div class="launch-cat-count" style="color:#34d399;">4 Active</div>
+                  <div class="launch-cat-title">Backend</div>
+                  <div class="launch-cat-count" style="color:#c4b5fd;">Postgres</div>
                 </div>
               </div>
             </div>
 
             <div class="cs-footer">
               <div class="cs-framework">
-                <span class="cs-fw-step done">Taxonomy</span>
-                <span class="cs-fw-step done">LLM Loop</span>
-                <span class="cs-fw-step done">5 Screens</span>
-                <span class="cs-fw-step done">Sean Ellis PMF</span>
+                <span class="cs-fw-step">Multi-Agent AI</span>
+                <span class="cs-fw-step">PRD Audit</span>
+                <span class="cs-fw-step">Dockerized OS</span>
               </div>
               <a href="case-study-launchguard.html" class="cs-link">
                 View Case Study
@@ -1335,54 +1529,54 @@
             </div>
           </div>
         </div>
+      </div>
 
-        <!-- CS05: Food Delivery Teardown -->
-        <div class="cs-card" data-cs="5">
+      <!-- Row 3: FinTech Loan Funnel + Retail Waste & Profit -->
+      <div class="cs-grid-2">
+
+        <!-- 04: FinTech Loan Funnel Optimization -->
+        <div class="cs-card reveal-item" data-cs="4">
           <div class="cs-accent-bar"></div>
           <div class="cs-card-glow"></div>
           <div class="cs-card-inner">
             <div class="cs-meta">
-              <span class="cs-number">Case Study 05</span>
-              <!-- Visible Status Tag -->
-              <span class="cs-status-tag status-teardown">Teardown Exercise</span>
+              <span class="cs-number">Project 04</span>
+              <span class="cs-status-tag status-concept">Product Strategy · A/B Design</span>
             </div>
             <div class="cs-domains">
-              <span class="cs-domain">Consumer Product</span>
-              <span class="cs-domain">Product Sense</span>
-              <span class="cs-domain">Growth &amp; Retention</span>
+              <span class="cs-domain">Funnel Analytics</span>
+              <span class="cs-domain">Account Aggregator</span>
+              <span class="cs-domain">Experiment Design</span>
             </div>
-            <h3 class="cs-title">Food Delivery Product Teardown</h3>
-            <p class="cs-desc">In-depth teardown of Zomato's engagement loop. Identifying the 'moderate user' (4–8 orders/mo) segment and proposing non-discount habit mechanics to lift frequency 15–20%.</p>
+            <h3 class="cs-title">FinTech Loan Funnel Optimization</h3>
+            <p class="cs-desc">Audited Indian digital lending journeys via App Store reviews, competitor analysis, and benchmarks — tracing <strong>60–70% drop-off</strong> to income verification and document upload across 3 borrower personas. Prioritized 4 features (AA income verification &amp; eligibility-first meter) and designed a <strong>3-phase A/B experiment</strong> projecting <strong>20–25% conversion lift</strong> and <strong>30% shorter application time</strong>.</p>
 
-            <!-- Visual Preview: Meal Planner & Streak Mockup -->
             <div class="cs-visual">
               <div class="cs-visual-header">
-                <span class="cs-visual-title" style="color: #f87171;">Habit Mechanics &amp; Meal Planner Preview</span>
+                <span class="cs-visual-title" style="color: #34d399;">AA Verification &amp; Eligibility-First Flow</span>
                 <div class="cs-visual-dots"><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div></div>
               </div>
-              <div class="teardown-visual">
-                <div class="streak-card">
-                  <div class="streak-title">7-Day Streak Active</div>
-                  <div style="font-size:0.68rem; color:var(--muted); margin-top:2px;">Priority Delivery Unlocked</div>
+              <div class="lending-wireframe">
+                <div class="wireframe-offer">
+                  <div class="wireframe-badge">● Projected Impact</div>
+                  <div class="wireframe-amt">+20–25%</div>
+                  <div style="font-size:0.68rem; color:var(--muted);">End-to-end conversion lift</div>
                 </div>
-                <div class="meal-planner-row">
-                  <div class="meal-day">M<br><strong style="color:var(--white);">Bowl</strong></div>
-                  <div class="meal-day">T<br><strong style="color:var(--white);">Salad</strong></div>
-                  <div class="meal-day">W<br><strong style="color:var(--white);">Wrap</strong></div>
-                  <div class="meal-day">T<br><strong style="color:var(--white);">Grill</strong></div>
-                  <div class="meal-day">F<br><strong style="color:var(--white);">Plate</strong></div>
+                <div class="wireframe-steps">
+                  <div class="wireframe-step-item"><span class="step-check">✓</span> 60–70% Drop-Off Diagnosed</div>
+                  <div class="wireframe-step-item"><span class="step-check">✓</span> AA Income Verification</div>
+                  <div class="wireframe-step-item"><span class="step-check">✓</span> 30% Faster Application</div>
                 </div>
               </div>
             </div>
 
             <div class="cs-footer">
               <div class="cs-framework">
-                <span class="cs-fw-step done">Segmentation</span>
-                <span class="cs-fw-step done">Habit Loop</span>
-                <span class="cs-fw-step done">5 Mockups</span>
-                <span class="cs-fw-step done">Retention Plan</span>
+                <span class="cs-fw-step">3 Personas</span>
+                <span class="cs-fw-step">4 Features</span>
+                <span class="cs-fw-step">3-Phase A/B</span>
               </div>
-              <a href="case-study-food-delivery.html" class="cs-link">
+              <a href="case-study-fintech.html" class="cs-link">
                 View Case Study
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
               </a>
@@ -1390,6 +1584,111 @@
           </div>
         </div>
 
+        <!-- 05: Retail Waste & Profit Optimization -->
+        <div class="cs-card reveal-item" data-cs="5">
+          <div class="cs-accent-bar"></div>
+          <div class="cs-card-glow"></div>
+          <div class="cs-card-inner">
+            <div class="cs-meta">
+              <span class="cs-number">Project 05</span>
+              <span class="cs-status-tag status-analytics">Analytics &amp; ML Build</span>
+            </div>
+            <div class="cs-domains">
+              <span class="cs-domain">Python &amp; Pandas</span>
+              <span class="cs-domain">EDA &amp; Modelling</span>
+              <span class="cs-domain">Prioritization</span>
+            </div>
+            <h3 class="cs-title">Retail Waste &amp; Profit Optimization</h3>
+            <p class="cs-desc">Analysed <strong>100K retail transactions across 50 stores</strong> to prioritize waste and profit drivers — uncovering that <strong>frozen meals drove the highest waste</strong> and <strong>low velocity was the strongest predictor</strong>. Built an end-to-end EDA-to-predictive-modelling pipeline guiding markdown pricing, overstock reduction, and inventory strategy.</p>
+
+            <div class="cs-visual">
+              <div class="cs-visual-header">
+                <span class="cs-visual-title" style="color: #fbbf24;">100K-Transaction EDA &amp; Driver Signal</span>
+                <div class="cs-visual-dots"><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div></div>
+              </div>
+              <div class="retail-grid">
+                <div class="retail-stat">
+                  <div class="retail-stat-k">Dataset Scope</div>
+                  <div class="retail-stat-v">100K Rows</div>
+                </div>
+                <div class="retail-stat">
+                  <div class="retail-stat-k">Store Footprint</div>
+                  <div class="retail-stat-v">50 Stores</div>
+                </div>
+                <div class="retail-stat">
+                  <div class="retail-stat-k">Top Predictor</div>
+                  <div class="retail-stat-v">Low Velocity</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cs-footer">
+              <div class="cs-framework">
+                <span class="cs-fw-step">Python / Pandas</span>
+                <span class="cs-fw-step">Markdown Model</span>
+                <span class="cs-fw-step">Inventory Ops</span>
+              </div>
+              <button type="button" class="cs-link" id="openRetailModal">
+                View Breakdown
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Row 4: Food Delivery Teardown (Full-width symmetrical closing card) -->
+      <div class="cs-card featured reveal-item" data-cs="6">
+        <div class="cs-accent-bar"></div>
+        <div class="cs-card-glow"></div>
+        <div class="cs-card-inner">
+          <div class="cs-meta">
+            <span class="cs-number">Case Study 06 · Consumer Product Sense</span>
+            <span class="cs-status-tag status-teardown">Teardown Exercise</span>
+          </div>
+
+          <div class="cs-domains">
+            <span class="cs-domain">Consumer Tech</span>
+            <span class="cs-domain">Habit Mechanics</span>
+            <span class="cs-domain">Growth &amp; Retention</span>
+          </div>
+
+          <h3 class="cs-title">Food Delivery Product Teardown (Zomato)</h3>
+          <p class="cs-desc">In-depth teardown of Zomato's engagement loop. Diagnosed discount dependency among mid-tier users (4–8 orders/mo) and proposed non-discount habit mechanics — an AI Weekly Meal Planner and streak rewards — to lift order frequency by <strong>15–20%</strong> while protecting unit economics.</p>
+
+          <div class="cs-visual">
+            <div class="cs-visual-header">
+              <span class="cs-visual-title" style="color: #f87171;">Habit Mechanics &amp; AI Weekly Meal Planner Preview</span>
+              <div class="cs-visual-dots"><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div><div class="cs-visual-dot"></div></div>
+            </div>
+            <div class="teardown-visual">
+              <div class="streak-card">
+                <div class="streak-title">7-Day Habit Streak Active</div>
+                <div style="font-size:0.68rem; color:var(--muted); margin-top:2px;">Priority Delivery Unlocked · Zero Discount Burn</div>
+              </div>
+              <div class="meal-planner-row">
+                <div class="meal-day">Mon<br><strong style="color:var(--white);">Bowl</strong></div>
+                <div class="meal-day">Tue<br><strong style="color:var(--white);">Salad</strong></div>
+                <div class="meal-day">Wed<br><strong style="color:var(--white);">Wrap</strong></div>
+                <div class="meal-day">Thu<br><strong style="color:var(--white);">Grill</strong></div>
+                <div class="meal-day">Fri<br><strong style="color:var(--white);">Plate</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cs-footer">
+            <div class="cs-framework">
+              <span class="cs-fw-step">Cohort Segmentation</span>
+              <span class="cs-fw-step">Habit Loop</span>
+              <span class="cs-fw-step">5 Wireframes</span>
+              <span class="cs-fw-step">Retention Plan</span>
+            </div>
+            <a href="case-study-food-delivery.html" class="cs-link">
+              View Case Study
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+            </a>
+          </div>
+        </div>
       </div>
 
     </div>
@@ -1399,114 +1698,102 @@
 <!-- SKILLS (Evidence-Based Proof Points) -->
 <section id="skills">
   <div class="container">
-    <div class="section-header">
-      <div class="section-tag">03 / Capabilities &amp; Proof Points</div>
-      <h2 class="section-title">Skills validated by evidence,<br>not self-rated percentages.</h2>
-      <p class="section-desc">Concrete proof points from field deployments, analytical frameworks, and data modeling.</p>
+    <div class="section-header reveal-item">
+      <div class="section-tag">03 / Capabilities &amp; Stack</div>
+      <h2 class="section-title">Product craft backed by<br>shipping &amp; technical depth.</h2>
+      <p class="section-desc">Combining 3 years of B2B Product Owner execution with MBA-level AI/ML foundations and hands-on engineering.</p>
     </div>
 
     <div class="skills-layout">
-      <!-- Left Column: Evidence-Based Proof Points -->
-      <div class="proof-points-list">
-        
+      <div class="proof-points-list reveal-item">
+
         <div class="proof-card">
           <div class="proof-card-header">
-            <span class="proof-skill-title">Customer Discovery &amp; User Research</span>
-            <span class="proof-evidence-badge">Direct Field Evidence</span>
+            <span class="proof-skill-title">End-to-End Product Ownership &amp; Agile</span>
+            <span class="proof-evidence-badge">3 Yrs · Kaiznn &amp; Mt. Fuji</span>
           </div>
           <p class="proof-desc">
-            Conducted <strong>100+ interviews</strong> across operators, plant process engineers, and credit underwriters. Translated messy plant-floor and back-office friction into structured, prioritized product backlog items.
+            Owned full SDLC across PRDs/BRDs, backlog prioritization, sprint planning &amp; grooming, user stories, acceptance criteria, and GTM launch across <strong>10+ live enterprise plants</strong>.
           </p>
         </div>
 
         <div class="proof-card">
           <div class="proof-card-header">
-            <span class="proof-skill-title">PRD Authoring &amp; Requirements Definition</span>
-            <span class="proof-evidence-badge">Shipped Specs</span>
+            <span class="proof-skill-title">Voice-of-Customer &amp; Market Strategy</span>
+            <span class="proof-evidence-badge">100+ Field Interviews</span>
           </div>
           <p class="proof-desc">
-            Authored full PRDs, user stories, acceptance criteria, and edge-case workflows bridging complex data pipelines (IoT telemetry &amp; RBI Account Aggregator APIs) into intuitive operational UI.
+            Led <strong>100+ on-site customer discovery interactions</strong> and competitor/market assessments — translating messy plant-floor and fintech user friction into high-ROI roadmap bets.
           </p>
         </div>
 
         <div class="proof-card">
           <div class="proof-card-header">
-            <span class="proof-skill-title">Prioritization &amp; Roadmapping (RICE)</span>
-            <span class="proof-evidence-badge">Framework Adoption</span>
+            <span class="proof-skill-title">Analytics, ML Validation &amp; Experimentation</span>
+            <span class="proof-evidence-badge">Python · Power BI · A/B</span>
           </div>
           <p class="proof-desc">
-            Applied <strong>RICE and Impact-Effort matrices</strong> to sequence core loops vs. deferred features across 3 case studies — protecting engineering bandwidth for foundational P0 hypotheses.
+            Partnered with data science to validate ML chemical dosing models (<strong>+8% accuracy, 12–15% cost cut</strong>), built real-time dashboards (<strong>15+ KPIs</strong>), and modelled 100K+ transaction &amp; 307K+ credit records.
           </p>
         </div>
 
         <div class="proof-card">
           <div class="proof-card-header">
-            <span class="proof-skill-title">Product &amp; Funnel Analytics</span>
-            <span class="proof-evidence-badge">Data-Driven</span>
+            <span class="proof-skill-title">Technical PM &amp; Full-Stack AI Prototyping</span>
+            <span class="proof-evidence-badge">Next.js · FastAPI · Node</span>
           </div>
           <p class="proof-desc">
-            Instrumented step-level drop-off funnels in lending and customer onboarding; modeled a <strong>20–25% conversion lift</strong> by replacing manual document uploads with automated verification.
+            Built working systems with <strong>Next.js, TypeScript, FastAPI, Node.js, PostgreSQL, and Docker</strong> — including multi-agent PRD governance and calibrated credit risk queues.
           </p>
         </div>
 
-        <div class="proof-card">
-          <div class="proof-card-header">
-            <span class="proof-skill-title">Cross-Functional Collaboration</span>
-            <span class="proof-evidence-badge">Cross-Team</span>
+        <div class="skills-stack-box">
+          <div class="skills-stack-title">Core Competencies &amp; Tooling</div>
+          <div class="domain-tags">
+            <span class="domain-tag">Product Roadmapping &amp; PRDs</span>
+            <span class="domain-tag">Backlog &amp; Sprint Grooming</span>
+            <span class="domain-tag">Agile / Scrum / SDLC</span>
+            <span class="domain-tag">Python (Pandas, NumPy, Scikit-learn)</span>
+            <span class="domain-tag">ML Model Validation</span>
+            <span class="domain-tag">PostgreSQL</span>
+            <span class="domain-tag">Power BI &amp; Excel</span>
+            <span class="domain-tag">Next.js · TypeScript · FastAPI</span>
+            <span class="domain-tag">Node.js · Docker</span>
+            <span class="domain-tag">JIRA &amp; GitHub</span>
+            <span class="domain-tag">SaaS Product Ops</span>
+            <span class="domain-tag">UI/UX &amp; Dashboard Design</span>
           </div>
-          <p class="proof-desc">
-            Partnered closely with machine learning engineers, field technicians, sales, and enterprise site heads to deliver on-site go-lives with <strong>zero critical downtime</strong> across 10+ installations.
-          </p>
-        </div>
-
-        <div class="proof-card">
-          <div class="proof-card-header">
-            <span class="proof-skill-title">Analytics &amp; AI Product Depth</span>
-            <span class="proof-evidence-badge">Python · ML Validation</span>
-          </div>
-          <p class="proof-desc">
-            Hands-on with <strong>Python (Pandas, NumPy, Scikit-learn), Power BI, statistical analysis</strong>, and ML model validation for chemical dosing and predictive modeling.
-          </p>
-        </div>
-
-        <div class="domain-tags">
-          <span class="domain-tag">Industrial IoT &amp; Automation</span>
-          <span class="domain-tag">Product Roadmapping &amp; PRDs</span>
-          <span class="domain-tag">Voice-of-Customer (100+ interviews)</span>
-          <span class="domain-tag">ML Model Validation</span>
-          <span class="domain-tag">SaaS Product Operations</span>
-          <span class="domain-tag">Dashboard Design (Power BI)</span>
-          <span class="domain-tag">Account Aggregator (AA)</span>
-          <span class="domain-tag">Python &amp; SQL</span>
-          <span class="domain-tag">JIRA &amp; Agile</span>
         </div>
       </div>
 
-      <!-- Right Column: Academic & Industry Edge Cards -->
-      <div class="skills-right">
+      <div class="skills-right reveal-item">
         <div class="skills-feature-card">
           <h3>Academic Rigor &amp; Leadership</h3>
-          <p>MBA in Data Science &amp; AI at IIT Mandi (CGPA 7.24) and B.Tech in Chemical Engineering from Anna University (CGPA 8.01).</p>
+          <p>MBA in Data Science &amp; AI at IIT Mandi (2025–2027, CGPA 7.24/10) and B.Tech in Chemical Engineering from Anna University (2018–2022, CGPA 8.01/10).</p>
           <div class="edu-details">
-            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">Data Science &amp; AI Specialization</span></div>
+            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">MBA (Data Science &amp; AI) — IIT Mandi</span></div>
             <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">Led Flagship Events: AIEXCELERATE 3.0 &amp; HIBS 3.0</span></div>
-            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">Statistical Modeling &amp; ML Validation</span></div>
+            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">Statistical Analysis, EDA &amp; Predictive Modelling</span></div>
           </div>
         </div>
 
         <div class="skills-feature-card">
-          <h3>Enterprise Field Edge</h3>
-          <p>3 years as Product Analyst at Haber Technologies owning the Kaiznn &amp; Mt. Fuji product lifecycles across 10+ plant-floor deployments.</p>
+          <h3>Enterprise B2B Field Edge</h3>
+          <p>Three years as Associate Product Manager at Haber owning Kaiznn &amp; Mt. Fuji across paper and water-treatment plants — preceded by a Process Engineering Internship.</p>
           <div class="edu-details">
-            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">100+ on-site customer discovery interactions</span></div>
-            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">15–20% chemical consumption reduction</span></div>
-            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">30% faster new-site onboarding time</span></div>
+            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">15–20% chemical consumption reduction across 10+ plants</span></div>
+            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">+8% dosing accuracy &amp; 12–15% chemical cost reduction</span></div>
+            <div class="edu-row"><div class="edu-dot"></div><span class="edu-text">15+ critical plant KPIs tracked in live dashboards</span></div>
           </div>
         </div>
 
         <div class="skills-feature-card">
           <h3>Core PM Principles</h3>
-          <p>1. Start with user friction, not feature hype.<br>2. Data is useful only when it drives a decision.<br>3. Implementation and onboarding are core product experiences.</p>
+          <p>
+            1. Anchor roadmaps in real user friction, not feature hype.<br>
+            2. Ground product bets in calibrated data and falsifiable metrics.<br>
+            3. Build tightly with engineering &amp; ML so specs survive production.
+          </p>
         </div>
       </div>
     </div>
@@ -1515,59 +1802,107 @@
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="container">
+  <div class="container reveal-item">
     <div class="section-tag contact-tag">04 / Contact</div>
     <h2 class="contact-title">
-      Let's build something<br><span>worth building.</span>
+      Let's build something<br><span>worth shipping.</span>
     </h2>
-    <p class="contact-desc">Open to Product Manager (PM) and Associate Product Manager (APM) roles, founder conversations, and high-impact teams. Based in India — available for remote or on-site roles.</p>
-    
+    <p class="contact-desc">Seeking Associate Product Manager (APM) and Technical Product Manager roles. Based in India — open to remote or on-site opportunities.</p>
+
     <div class="contact-ctas">
       <a href="mailto:mankarkartik24@gmail.com" class="btn-resume">
         <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zM22 6l-10 7L2 6"/></svg>
         Send an Email
       </a>
-      <a href="Kartik_Mankar_Resume.pdf" target="_blank" class="btn-primary" download>
+      <a href="kartik%20mankar%20cv.pdf" target="_blank" class="btn-primary" download="kartik mankar cv.pdf">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
-        Download Resume (PDF)
+        Download CV (PDF)
       </a>
-      <a href="tel:+919359552837" class="btn-secondary">Call: +91 9359552837</a>
-      <a href="https://linkedin.com/in/kartikmankar" target="_blank" rel="noopener" class="btn-secondary">LinkedIn Profile →</a>
+      <a href="https://linkedin.com/in/kartik-mankar-632b09203" target="_blank" rel="noopener" class="btn-secondary">LinkedIn →</a>
+      <a href="https://github.com/KartikMankar24" target="_blank" rel="noopener" class="btn-secondary">GitHub →</a>
     </div>
 
     <div class="contact-grid">
       <a href="mailto:mankarkartik24@gmail.com" class="contact-item">
-        <span class="contact-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zM22 6l-10 7L2 6"/></svg></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zM22 6l-10 7L2 6"/></svg>
         mankarkartik24@gmail.com
       </a>
       <a href="mailto:mb25011@students.iitmandi.ac.in" class="contact-item">
-        <span class="contact-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5zM6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/></svg>
         mb25011@students.iitmandi.ac.in
       </a>
       <a href="tel:+919359552837" class="contact-item">
-        <span class="contact-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         +91 9359552837
       </a>
-      <div class="contact-item">
-        <span class="contact-item-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        India · Open to Relocate / Remote
-      </div>
+      <a href="https://github.com/KartikMankar24" target="_blank" rel="noopener" class="contact-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        github.com/KartikMankar24
+      </a>
+    </div>
   </div>
 </section>
 
-<!-- FOOTER (Updated to 2026) -->
+<!-- FOOTER -->
 <footer>
-  <div class="footer-logo"><span>Kartik Mankar</span> — PM Portfolio · 2026</div>
+  <div class="footer-logo"><span>Kartik Mankar</span> — Associate &amp; Technical PM · 2026</div>
   <div class="footer-links">
     <a href="case-study-haber.html">Haber</a>
     <a href="case-study-credit-risk.html">Credit Risk</a>
-    <a href="case-study-fintech.html">FinTech Lending</a>
     <a href="case-study-launchguard.html">LaunchGuard</a>
+    <a href="case-study-fintech.html">FinTech Funnel</a>
     <a href="case-study-food-delivery.html">Teardown</a>
-    <a href="Kartik_Mankar_Resume.pdf" target="_blank" download>Resume PDF</a>
+    <a href="kartik%20mankar%20cv.pdf" target="_blank" download="kartik mankar cv.pdf">CV (PDF)</a>
   </div>
   <div class="footer-copy">Built with intent. Shipped with precision. © 2026 Kartik Mankar.</div>
 </footer>
+
+<!-- RETAIL WASTE & PROFIT BREAKDOWN MODAL -->
+<div class="modal-backdrop" id="retailModal" role="dialog" aria-modal="true" aria-labelledby="retailModalTitle">
+  <div class="modal-panel">
+    <button type="button" class="modal-close" id="closeRetailModal" aria-label="Close modal">&times;</button>
+    <div class="modal-kicker">Project 05 · Prioritization, Python, Pandas, EDA &amp; Predictive Modelling</div>
+    <h3 class="modal-title" id="retailModalTitle">Retail Waste &amp; Profit Optimization</h3>
+    <p class="modal-lead">
+      End-to-end analytics and product prioritization build analysing 100,000 retail transactions across 50 stores to isolate shrink/waste drivers and guide markdown pricing and inventory strategy.
+    </p>
+
+    <div class="modal-grid">
+      <div class="modal-kpi">
+        <div class="modal-kpi-v">100,000</div>
+        <div class="modal-kpi-l">Retail Transactions Analysed</div>
+      </div>
+      <div class="modal-kpi">
+        <div class="modal-kpi-v">50 Stores</div>
+        <div class="modal-kpi-l">Multi-Store Footprint</div>
+      </div>
+      <div class="modal-kpi">
+        <div class="modal-kpi-v">Frozen Meals</div>
+        <div class="modal-kpi-l">Highest Waste Category</div>
+      </div>
+    </div>
+
+    <div class="modal-section">
+      <h4>Key Analytical Findings</h4>
+      <ul>
+        <li><strong>Category Driver:</strong> Frozen meals accounted for the highest spoilage and waste concentration across stores.</li>
+        <li><strong>Leading Signal:</strong> Low SKU velocity emerged as the strongest predictive signal of end-of-cycle waste and margin erosion.</li>
+      </ul>
+    </div>
+
+    <div class="modal-section">
+      <h4>Pipeline &amp; Product Decisions</h4>
+      <ul>
+        <li>Built a Python/Pandas EDA-to-predictive-modelling pipeline scoring SKU waste risk ahead of expiry windows.</li>
+        <li>Applied a prioritization framework pairing waste exposure with margin impact to trigger targeted markdown pricing, reduce overstock ordering, and rebalance store-level inventory.</li>
+      </ul>
+    </div>
+
+    <div style="display:flex; justify-content:flex-end; gap:12px; margin-top:22px;">
+      <a href="https://github.com/KartikMankar24" target="_blank" rel="noopener" class="cs-link">View GitHub Profile ↗</a>
+    </div>
+  </div>
+</div>
 
 <!-- THREE.JS CDN -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -1582,6 +1917,24 @@ window.addEventListener('DOMContentLoaded', () => {
     if (loader) loader.classList.add('hidden');
   }, 250);
 });
+
+/* ═══════════════════════════════════════════
+   SCROLL REVEAL
+═══════════════════════════════════════════ */
+(function() {
+  if (!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js-reveal');
+  const items = document.querySelectorAll('.reveal-item');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+  items.forEach(el => observer.observe(el));
+})();
 
 /* ═══════════════════════════════════════════
    MOBILE NAVIGATION TOGGLE
@@ -1600,6 +1953,24 @@ if (navToggle && mobileMenu) {
     });
   });
 }
+
+/* ═══════════════════════════════════════════
+   RETAIL MODAL
+═══════════════════════════════════════════ */
+(function() {
+  const modal = document.getElementById('retailModal');
+  const openBtn = document.getElementById('openRetailModal');
+  const closeBtn = document.getElementById('closeRetailModal');
+  if (!modal || !openBtn || !closeBtn) return;
+
+  const openModal = () => modal.classList.add('open');
+  const closeModal = () => modal.classList.remove('open');
+
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+})();
 
 /* ═══════════════════════════════════════════
    CUSTOM CURSOR (Desktop / fine pointer only)
@@ -1627,7 +1998,7 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
   }
   animateCursor();
 
-  document.querySelectorAll('a, button, .cs-card, .stat-card, .proof-card, .hero-profile-card').forEach(el => {
+  document.querySelectorAll('a, button, .cs-card, .stat-card, .proof-card, .exp-card, .hero-profile-card').forEach(el => {
     el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
     el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
   });
@@ -1665,7 +2036,6 @@ window.addEventListener('scroll', () => {
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   renderer.setClearColor(0x000000, 0);
 
-  /* Particles */
   const COUNT = window.innerWidth < 768 ? 45 : 90;
   const pPos  = new Float32Array(COUNT * 3);
   const vels  = [];
@@ -1685,7 +2055,6 @@ window.addEventListener('scroll', () => {
   const particles = new THREE.Points(pGeo, pMat);
   scene.add(particles);
 
-  /* Lines */
   const MAX_LINES = COUNT * COUNT;
   const lPos  = new Float32Array(MAX_LINES * 6);
   const lCol  = new Float32Array(MAX_LINES * 6);
@@ -1695,14 +2064,12 @@ window.addEventListener('scroll', () => {
   const lMat  = new THREE.LineSegments(lGeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.45 }));
   scene.add(lMat);
 
-  /* Icosahedron */
   const icoGeo = new THREE.IcosahedronGeometry(9, 1);
   const icoMat = new THREE.MeshBasicMaterial({ color: 0x0ea5e9, wireframe: true, transparent: true, opacity: 0.08 });
   const ico = new THREE.Mesh(icoGeo, icoMat);
   ico.position.set(24, 6, -8);
   scene.add(ico);
 
-  /* Mouse parallax */
   let mx = 0, my = 0, tmx = 0, tmy = 0;
   document.addEventListener('mousemove', e => {
     mx = (e.clientX / window.innerWidth  - 0.5) * 2;
